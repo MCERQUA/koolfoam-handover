@@ -1,0 +1,954 @@
+{
+  "domain": "koolfoamllc.com",
+  "service": "Spray Foam Insulation",
+  "city": "Enid",
+  "service_area_matrix": [
+    {
+      "service": "Spray Foam Insulation",
+      "city": "Enid, OK",
+      "slug": "spray-foam-insulation-enid",
+      "title": "Spray Foam Insulation in Enid, OK",
+      "primary_keyword": "spray foam insulation enid",
+      "volume": 0,
+      "distance_mi": 0.0,
+      "page_type": "money",
+      "h1": "Spray Foam Insulation in Enid"
+    },
+    {
+      "service": "Spray Foam Insulation",
+      "city": "Kremlin, OK",
+      "slug": "spray-foam-insulation-kremlin",
+      "title": "Spray Foam Insulation in Kremlin, OK",
+      "primary_keyword": "spray foam insulation kremlin",
+      "volume": 0,
+      "distance_mi": 8.2,
+      "page_type": "money",
+      "h1": "Spray Foam Insulation in Kremlin"
+    },
+    {
+      "service": "Spray Foam Insulation",
+      "city": "Fairmont, OK",
+      "slug": "spray-foam-insulation-fairmont",
+      "title": "Spray Foam Insulation in Fairmont, OK",
+      "primary_keyword": "spray foam insulation fairmont",
+      "volume": 0,
+      "distance_mi": 8.4,
+      "page_type": "money",
+      "h1": "Spray Foam Insulation in Fairmont"
+    },
+    {
+      "service": "Spray Foam Insulation",
+      "city": "Waukomis, OK",
+      "slug": "spray-foam-insulation-waukomis",
+      "title": "Spray Foam Insulation in Waukomis, OK",
+      "primary_keyword": "spray foam insulation waukomis",
+      "volume": 0,
+      "distance_mi": 8.9,
+      "page_type": "money",
+      "h1": "Spray Foam Insulation in Waukomis"
+    },
+    {
+      "service": "Spray Foam Insulation",
+      "city": "Carrier, OK",
+      "slug": "spray-foam-insulation-carrier",
+      "title": "Spray Foam Insulation in Carrier, OK",
+      "primary_keyword": "spray foam insulation carrier",
+      "volume": 0,
+      "distance_mi": 11.1,
+      "page_type": "money",
+      "h1": "Spray Foam Insulation in Carrier"
+    }
+  ],
+  "supporting_content": [
+    {
+      "article_title": "How Much Does Spray Foam Insulation Cost in Enid? (2026 Price Guide)",
+      "target_keyword": "Spray Foam Insulation (cost)",
+      "volume": 0,
+      "cluster": "Cost & Pricing",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "What Drives the Price of Spray Foam Insulation: 6 Factors Explained",
+      "target_keyword": "Spray Foam Insulation (cost)",
+      "volume": 0,
+      "cluster": "Cost & Pricing",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "Is Spray Foam Insulation Worth the Cost? An Honest Breakdown",
+      "target_keyword": "Spray Foam Insulation (cost)",
+      "volume": 0,
+      "cluster": "Cost & Pricing",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "Spray Foam Insulation: What to Expect, Step by Step",
+      "target_keyword": "Spray Foam Insulation (how-to)",
+      "volume": 0,
+      "cluster": "How-To & Guides",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "How to Choose a Spray Foam Insulation Provider in Enid",
+      "target_keyword": "Spray Foam Insulation (how-to)",
+      "volume": 0,
+      "cluster": "How-To & Guides",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "Preparing for Your Spray Foam Insulation Appointment: A Checklist",
+      "target_keyword": "Spray Foam Insulation (how-to)",
+      "volume": 0,
+      "cluster": "How-To & Guides",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "DIY vs. Professional Spray Foam Insulation: Which Is Right for You?",
+      "target_keyword": "Spray Foam Insulation (comparisons)",
+      "volume": 0,
+      "cluster": "Comparisons & Decisions",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "How to Compare Spray Foam Insulation Quotes (Without Getting Burned)",
+      "target_keyword": "Spray Foam Insulation (comparisons)",
+      "volume": 0,
+      "cluster": "Comparisons & Decisions",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "Spray Foam Insulation in Enid: Your Top Questions Answered",
+      "target_keyword": "Spray Foam Insulation (education)",
+      "volume": 0,
+      "cluster": "Education & FAQ",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "How Long Does Spray Foam Insulation Last? What to Know",
+      "target_keyword": "Spray Foam Insulation (education)",
+      "volume": 0,
+      "cluster": "Education & FAQ",
+      "supports_money_page": "spray-foam-insulation-enid"
+    },
+    {
+      "article_title": "Common Spray Foam Insulation Myths \u2014 and the Truth",
+      "target_keyword": "Spray Foam Insulation (education)",
+      "volume": 0,
+      "cluster": "Education & FAQ",
+      "supports_money_page": "spray-foam-insulation-enid"
+    }
+  ],
+  "interlink_map": [
+    {
+      "from": "spray-foam-insulation",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "spray foam insulation enid",
+      "type": "pillar-down"
+    },
+    {
+      "from": "spray-foam-insulation-enid",
+      "to": "spray-foam-insulation",
+      "anchor": "Spray Foam Insulation",
+      "type": "pillar-up"
+    },
+    {
+      "from": "spray-foam-insulation",
+      "to": "spray-foam-insulation-kremlin",
+      "anchor": "spray foam insulation kremlin",
+      "type": "pillar-down"
+    },
+    {
+      "from": "spray-foam-insulation-kremlin",
+      "to": "spray-foam-insulation",
+      "anchor": "Spray Foam Insulation",
+      "type": "pillar-up"
+    },
+    {
+      "from": "spray-foam-insulation",
+      "to": "spray-foam-insulation-fairmont",
+      "anchor": "spray foam insulation fairmont",
+      "type": "pillar-down"
+    },
+    {
+      "from": "spray-foam-insulation-fairmont",
+      "to": "spray-foam-insulation",
+      "anchor": "Spray Foam Insulation",
+      "type": "pillar-up"
+    },
+    {
+      "from": "spray-foam-insulation",
+      "to": "spray-foam-insulation-waukomis",
+      "anchor": "spray foam insulation waukomis",
+      "type": "pillar-down"
+    },
+    {
+      "from": "spray-foam-insulation-waukomis",
+      "to": "spray-foam-insulation",
+      "anchor": "Spray Foam Insulation",
+      "type": "pillar-up"
+    },
+    {
+      "from": "spray-foam-insulation",
+      "to": "spray-foam-insulation-carrier",
+      "anchor": "spray foam insulation carrier",
+      "type": "pillar-down"
+    },
+    {
+      "from": "spray-foam-insulation-carrier",
+      "to": "spray-foam-insulation",
+      "anchor": "Spray Foam Insulation",
+      "type": "pillar-up"
+    },
+    {
+      "from": "spray-foam-insulation-enid",
+      "to": "spray-foam-insulation-kremlin",
+      "anchor": "spray foam insulation kremlin",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-enid",
+      "to": "spray-foam-insulation-fairmont",
+      "anchor": "spray foam insulation fairmont",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-enid",
+      "to": "spray-foam-insulation-waukomis",
+      "anchor": "spray foam insulation waukomis",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-enid",
+      "to": "spray-foam-insulation-carrier",
+      "anchor": "spray foam insulation carrier",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-kremlin",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "spray foam insulation enid",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-kremlin",
+      "to": "spray-foam-insulation-fairmont",
+      "anchor": "spray foam insulation fairmont",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-kremlin",
+      "to": "spray-foam-insulation-waukomis",
+      "anchor": "spray foam insulation waukomis",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-kremlin",
+      "to": "spray-foam-insulation-carrier",
+      "anchor": "spray foam insulation carrier",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-fairmont",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "spray foam insulation enid",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-fairmont",
+      "to": "spray-foam-insulation-kremlin",
+      "anchor": "spray foam insulation kremlin",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-fairmont",
+      "to": "spray-foam-insulation-waukomis",
+      "anchor": "spray foam insulation waukomis",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-fairmont",
+      "to": "spray-foam-insulation-carrier",
+      "anchor": "spray foam insulation carrier",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-waukomis",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "spray foam insulation enid",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-waukomis",
+      "to": "spray-foam-insulation-kremlin",
+      "anchor": "spray foam insulation kremlin",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-waukomis",
+      "to": "spray-foam-insulation-fairmont",
+      "anchor": "spray foam insulation fairmont",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-waukomis",
+      "to": "spray-foam-insulation-carrier",
+      "anchor": "spray foam insulation carrier",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-carrier",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "spray foam insulation enid",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-carrier",
+      "to": "spray-foam-insulation-kremlin",
+      "anchor": "spray foam insulation kremlin",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-carrier",
+      "to": "spray-foam-insulation-fairmont",
+      "anchor": "spray foam insulation fairmont",
+      "type": "sibling-city"
+    },
+    {
+      "from": "spray-foam-insulation-carrier",
+      "to": "spray-foam-insulation-waukomis",
+      "anchor": "spray foam insulation waukomis",
+      "type": "sibling-city"
+    },
+    {
+      "from": "blog/how-much-does-spray-foam-insulation-cost-in-enid-2026-price-guide",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (cost)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/what-drives-the-price-of-spray-foam-insulation-6-factors-explained",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (cost)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/is-spray-foam-insulation-worth-the-cost-an-honest-breakdown",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (cost)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/spray-foam-insulation-what-to-expect-step-by-step",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (how-to)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/how-to-choose-a-spray-foam-insulation-provider-in-enid",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (how-to)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/preparing-for-your-spray-foam-insulation-appointment-a-checklist",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (how-to)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/diy-vs-professional-spray-foam-insulation-which-is-right-for-you",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (comparisons)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/how-to-compare-spray-foam-insulation-quotes-without-getting-burned",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (comparisons)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/spray-foam-insulation-in-enid-your-top-questions-answered",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (education)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/how-long-does-spray-foam-insulation-last-what-to-know",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (education)",
+      "type": "blog-up"
+    },
+    {
+      "from": "blog/common-spray-foam-insulation-myths-and-the-truth",
+      "to": "spray-foam-insulation-enid",
+      "anchor": "Spray Foam Insulation (education)",
+      "type": "blog-up"
+    }
+  ],
+  "coverage": {
+    "universe_size": 22,
+    "covered": 0,
+    "partial": 1,
+    "missing": 21,
+    "items": [
+      {
+        "keyword": "spray foam insulation spray",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray in foam insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "foam spray for insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray in insulation foam",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray foam insulation foam",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray insulation foam",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray on foam insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "insulation spray foam",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray foam foam insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray foam insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray foam spray foam insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray foam and insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "insulation foam spray",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "foam insulation spray",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "spray foam for insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "foam spray in insulation",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "insulation with spray foam",
+        "volume": 90500,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "insulation foam spray kit",
+        "volume": 22200,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "insulation spray foam kits",
+        "volume": 22200,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "foam insulation spray kits",
+        "volume": 22200,
+        "status": "missing",
+        "our_position": null
+      },
+      {
+        "keyword": "oklahoma city spray foam insulation",
+        "volume": 110,
+        "status": "missing",
+        "our_position": 119
+      },
+      {
+        "keyword": "oklahoma spray foam insulation",
+        "volume": 40,
+        "status": "partial",
+        "our_position": 23
+      }
+    ]
+  },
+  "services": [
+    "Spray Foam Insulation"
+  ],
+  "services_source": "intake",
+  "service_areas": [
+    {
+      "city": "Enid",
+      "state": "OK",
+      "distance_mi": 0.0
+    },
+    {
+      "city": "Kremlin",
+      "state": "OK",
+      "distance_mi": 8.2
+    },
+    {
+      "city": "Fairmont",
+      "state": "OK",
+      "distance_mi": 8.4
+    },
+    {
+      "city": "Waukomis",
+      "state": "OK",
+      "distance_mi": 8.9
+    },
+    {
+      "city": "Carrier",
+      "state": "OK",
+      "distance_mi": 11.1
+    }
+  ],
+  "generated_for": "website-builder Phase 1 (consume instead of re-researching)",
+  "all_keywords": [
+    {
+      "keyword": "spray foam insulation spray",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray in foam insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "foam spray for insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray in insulation foam",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray foam insulation foam",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray insulation foam",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 0,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray on foam insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "insulation spray foam",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray foam foam insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray foam insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray foam spray foam insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray foam and insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "insulation foam spray",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "foam insulation spray",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "spray foam for insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "foam spray in insulation",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 31,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "insulation with spray foam",
+      "volume": 90500,
+      "cpc": 4.14,
+      "difficulty": 15,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "insulation foam spray kit",
+      "volume": 22200,
+      "cpc": 2.45,
+      "difficulty": 14,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "insulation spray foam kits",
+      "volume": 22200,
+      "cpc": 2.45,
+      "difficulty": 14,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "foam insulation spray kits",
+      "volume": 22200,
+      "cpc": 2.45,
+      "difficulty": 14,
+      "our_position": null,
+      "intent": "transactional",
+      "source": "suggestion"
+    },
+    {
+      "keyword": "oklahoma city spray foam insulation",
+      "volume": 110,
+      "cpc": 0.0,
+      "difficulty": 0,
+      "our_position": 119,
+      "intent": "transactional",
+      "source": "gap"
+    },
+    {
+      "keyword": "oklahoma spray foam insulation",
+      "volume": 40,
+      "cpc": 0.0,
+      "difficulty": 0,
+      "our_position": 23,
+      "intent": "transactional",
+      "source": "gap"
+    }
+  ],
+  "summary": {
+    "ranked_keywords": 14,
+    "keyword_gaps": 2,
+    "quick_wins": 0,
+    "recommended_pages": 3,
+    "content_articles": 11,
+    "top_competitor": "oksprayfoam.com",
+    "live_ranked_keywords": 3,
+    "live_first_page_keywords": 2
+  },
+  "live_rankings": [
+    {
+      "keyword": "koolfoamllc",
+      "position": 1,
+      "page": 1,
+      "volume": 0,
+      "url": "/"
+    },
+    {
+      "keyword": "Spray Foam Insulation Enid",
+      "position": 5,
+      "page": 1,
+      "volume": 0,
+      "url": "/"
+    },
+    {
+      "keyword": "Spray Foam Insulation OK",
+      "position": 17,
+      "page": 2,
+      "volume": 0,
+      "url": "/blog/is-spray-foam-insulation-safe-in-oklahoma-homes/"
+    }
+  ],
+  "live_first_page_count": 2,
+  "live_ranked_count": 3,
+  "keyword_gaps": [
+    {
+      "keyword": "oklahoma city spray foam insulation",
+      "volume": 110,
+      "competitor": "oksprayfoam.com",
+      "competitor_position": 63,
+      "your_position": 119
+    },
+    {
+      "keyword": "oklahoma spray foam insulation",
+      "volume": 40,
+      "competitor": "oksprayfoam.com",
+      "competitor_position": 17,
+      "your_position": 23
+    }
+  ],
+  "quick_wins": [],
+  "recommended_pages": [
+    {
+      "slug": "spray-foam-insulation-spray",
+      "title": "Spray Foam Insulation",
+      "page_type": "service",
+      "primary_keyword": "spray foam insulation spray",
+      "volume": 90500,
+      "secondary_keywords": [],
+      "h1": "Spray Foam Insulation",
+      "intent": "transactional"
+    },
+    {
+      "slug": "insulation-foam-spray-kit",
+      "title": "Insulation Foam Spray Kit",
+      "page_type": "service",
+      "primary_keyword": "insulation foam spray kit",
+      "volume": 22200,
+      "secondary_keywords": [],
+      "h1": "Insulation Foam Spray Kit",
+      "intent": "transactional"
+    },
+    {
+      "slug": "oklahoma-city-spray-foam-insulation",
+      "title": "Oklahoma City Spray Foam Insulation",
+      "page_type": "service",
+      "primary_keyword": "oklahoma city spray foam insulation",
+      "volume": 110,
+      "secondary_keywords": [],
+      "h1": "Oklahoma City Spray Foam Insulation",
+      "intent": "transactional"
+    }
+  ],
+  "content_clusters": [
+    {
+      "name": "Cost & Pricing",
+      "pillar": "Cost & Pricing",
+      "articles": [
+        {
+          "title": "How Much Does Spray Foam Insulation Cost in Enid? (2026 Price Guide)",
+          "target_keyword": "Spray Foam Insulation (cost)",
+          "volume": 0
+        },
+        {
+          "title": "What Drives the Price of Spray Foam Insulation: 6 Factors Explained",
+          "target_keyword": "Spray Foam Insulation (cost)",
+          "volume": 0
+        },
+        {
+          "title": "Is Spray Foam Insulation Worth the Cost? An Honest Breakdown",
+          "target_keyword": "Spray Foam Insulation (cost)",
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "name": "How-To & Guides",
+      "pillar": "How-To & Guides",
+      "articles": [
+        {
+          "title": "Spray Foam Insulation: What to Expect, Step by Step",
+          "target_keyword": "Spray Foam Insulation (how-to)",
+          "volume": 0
+        },
+        {
+          "title": "How to Choose a Spray Foam Insulation Provider in Enid",
+          "target_keyword": "Spray Foam Insulation (how-to)",
+          "volume": 0
+        },
+        {
+          "title": "Preparing for Your Spray Foam Insulation Appointment: A Checklist",
+          "target_keyword": "Spray Foam Insulation (how-to)",
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "name": "Comparisons & Decisions",
+      "pillar": "Comparisons & Decisions",
+      "articles": [
+        {
+          "title": "DIY vs. Professional Spray Foam Insulation: Which Is Right for You?",
+          "target_keyword": "Spray Foam Insulation (comparisons)",
+          "volume": 0
+        },
+        {
+          "title": "How to Compare Spray Foam Insulation Quotes (Without Getting Burned)",
+          "target_keyword": "Spray Foam Insulation (comparisons)",
+          "volume": 0
+        }
+      ]
+    },
+    {
+      "name": "Education & FAQ",
+      "pillar": "Education & FAQ",
+      "articles": [
+        {
+          "title": "Spray Foam Insulation in Enid: Your Top Questions Answered",
+          "target_keyword": "Spray Foam Insulation (education)",
+          "volume": 0
+        },
+        {
+          "title": "How Long Does Spray Foam Insulation Last? What to Know",
+          "target_keyword": "Spray Foam Insulation (education)",
+          "volume": 0
+        },
+        {
+          "title": "Common Spray Foam Insulation Myths \u2014 and the Truth",
+          "target_keyword": "Spray Foam Insulation (education)",
+          "volume": 0
+        }
+      ]
+    }
+  ],
+  "core_pillar": "Spray Foam Insulation (Pillar Page)",
+  "competitors": [
+    {
+      "domain": "oksprayfoam.com",
+      "traffic_estimate": 1,
+      "ranking_keywords": 5
+    },
+    {
+      "domain": "supremesprayfoamokc.com",
+      "traffic_estimate": 4,
+      "ranking_keywords": 5
+    },
+    {
+      "domain": "risefoam.com",
+      "traffic_estimate": 106,
+      "ranking_keywords": 5
+    },
+    {
+      "domain": "edmondsprayfoam.com",
+      "traffic_estimate": 3,
+      "ranking_keywords": 5
+    },
+    {
+      "domain": "oklahomasprayfoaminsulation.net",
+      "traffic_estimate": 211,
+      "ranking_keywords": 5
+    }
+  ]
+}

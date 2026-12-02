@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="page-icon" content="tools">
+<title>JamBot Field Intelligence — Kool Foam</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d1117;
+  --bg-card: #161b22;
+  --bg-card-alt: #1c2333;
+  --text: #e2e8f0;
+  --text-dim: #8b949e;
+  --text-bright: #ffffff;
+  --blue: #3b82f6;
+  --blue-glow: rgba(59,130,246,0.15);
+  --blue-dark: #1e3a5f;
+  --amber: #f59e0b;
+  --amber-glow: rgba(245,158,11,0.15);
+  --amber-dark: #78350f;
+  --red: #ef4444;
+  --red-glow: rgba(239,68,68,0.12);
+  --green: #10b981;
+  --green-glow: rgba(16,185,129,0.12);
+  --border: #30363d;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 20px 60px;
+}
+
+/* ── Hero ── */
+.hero {
+  text-align: center;
+  padding: 48px 20px 40px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 48px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--amber-glow);
+  color: var(--amber);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(245,158,11,0.25);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text-bright);
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.hero h1 .highlight-blue { color: var(--blue); }
+.hero h1 .highlight-amber { color: var(--amber); }
+
+.hero .subtitle {
+  font-size: 17px;
+  color: var(--text-dim);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* ── Sections ── */
+.section { margin-bottom: 48px; }
+.section-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--blue);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.section h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-bright);
+  margin-bottom: 6px;
+}
+.section .section-desc {
+  color: var(--text-dim);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+
+/* ── Cards ── */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 16px;
+}
+.card-accent-blue { border-left: 3px solid var(--blue); }
+.card-accent-amber { border-left: 3px solid var(--amber); }
+.card-accent-red { border-left: 3px solid var(--red); }
+.card-accent-green { border-left: 3px solid var(--green); }
+
+.card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-bright);
+  margin-bottom: 10px;
+}
+.card p, .card li {
+  font-size: 14px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+.card ul { padding-left: 18px; }
+.card li { margin-bottom: 6px; }
+
+/* ── Stat Row ── */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  text-align: center;
+}
+.stat-card .stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-card .stat-value.blue { color: var(--blue); }
+.stat-card .stat-value.amber { color: var(--amber); }
+.stat-card .stat-value.red { color: var(--red); }
+.stat-card .stat-value.green { color: var(--green); }
+.stat-card .stat-label {
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+/* ── Flow Diagram ── */
+.flow-container {
+  overflow-x: auto;
+  padding: 8px 0;
+  margin-bottom: 24px;
+}
+.flow {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  min-width: fit-content;
+  padding: 20px 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.flow-node {
+  flex-shrink: 0;
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  text-align: center;
+  min-width: 100px;
+}
+.flow-node .node-icon {
+  font-size: 20px;
+  margin-bottom: 4px;
+  display: block;
+}
+.flow-node .node-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-bright);
+  display: block;
+}
+.flow-node .node-sub {
+  font-size: 10px;
+  color: var(--text-dim);
+  display: block;
+}
+.flow-node.source { border-color: var(--amber); background: var(--amber-glow); }
+.flow-node.bottleneck { border-color: var(--red); background: var(--red-glow); }
+.flow-node.target { border-color: var(--blue); background: var(--blue-glow); }
+
+.flow-arrow {
+  flex-shrink: 0;
+  width: 36px;
+  height: 2px;
+  background: var(--border);
+  position: relative;
+}
+.flow-arrow::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: -4px;
+  border: 5px solid transparent;
+  border-left-color: var(--border);
+}
+.flow-arrow.manual {
+  background: var(--red);
+  opacity: 0.6;
+}
+.flow-arrow.manual::after { border-left-color: var(--red); }
+
+/* ── Comparison Grid ── */
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 640px) { .compare-grid { grid-template-columns: 1fr; } }
+
+.compare-col h3 {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+}
+.compare-col.before h3 {
+  background: var(--red-glow);
+  color: var(--red);
+  border: 1px solid rgba(239,68,68,0.25);
+}
+.compare-col.after h3 {
+  background: var(--green-glow);
+  color: var(--green);
+  border: 1px solid rgba(16,185,129,0.25);
+}
+
+.step-list {
+  list-style: none;
+  padding: 0;
+}
+.step-list li {
+  font-size: 13px;
+  color: var(--text-dim);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.step-list li:last-child { border-bottom: none; }
+.step-list .step-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-dim);
+  min-width: 24px;
+  flex-shrink: 0;
+  padding-top: 1px;
+}
+
+/* ── Timeline ── */
+.timeline {
+  position: relative;
+  padding-left: 28px;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 28px;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -24px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid var(--blue);
+  background: var(--bg);
+}
+.timeline-item.phase-2::before { border-color: var(--amber); }
+.timeline-item.phase-3::before { border-color: var(--green); }
+.timeline-item .tl-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.timeline-item .tl-phase {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--blue);
+  background: var(--blue-glow);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.timeline-item.phase-2 .tl-phase { color: var(--amber); background: var(--amber-glow); }
+.timeline-item.phase-3 .tl-phase { color: var(--green); background: var(--green-glow); }
+.timeline-item .tl-time {
+  font-size: 12px;
+  color: var(--text-dim);
+}
+.timeline-item h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-bright);
+  margin-bottom: 4px;
+}
+.timeline-item p {
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+/* ── Checklist ── */
+.checklist { list-style: none; padding: 0; }
+.checklist li {
+  font-size: 14px;
+  color: var(--text-dim);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.checklist li:last-child { border-bottom: none; }
+.check-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+.check-icon.has { background: var(--green); border-color: var(--green); }
+.check-icon.need { border-color: var(--amber); }
+.check-icon.has::after, .check-icon.need::after {
+  font-size: 12px;
+  font-weight: 700;
+}
+.check-icon.has::after { content: '\2713'; color: #fff; }
+.check-icon.need::after { content: '?'; color: var(--amber); }
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+  color: var(--text-bright);
+}
+.btn-primary {
+  background: var(--blue);
+  color: #fff;
+}
+.btn-primary:hover { background: #2563eb; transform: translateY(-1px); }
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.btn-secondary:hover { border-color: var(--text-dim); background: var(--bg-card); }
+.btn-amber {
+  background: var(--amber);
+  color: #000;
+}
+.btn-amber:hover { background: #d97706; transform: translateY(-1px); }
+
+.cta-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+/* ── Tag ── */
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.3px;
+}
+.tag-blue { background: var(--blue-glow); color: var(--blue); border: 1px solid rgba(59,130,246,0.2); }
+.tag-amber { background: var(--amber-glow); color: var(--amber); border: 1px solid rgba(245,158,11,0.2); }
+.tag-red { background: var(--red-glow); color: var(--red); border: 1px solid rgba(239,68,68,0.2); }
+.tag-green { background: var(--green-glow); color: var(--green); border: 1px solid rgba(16,185,129,0.2); }
+
+/* ── Replaces Banner ── */
+.replaces-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.replaces-item {
+  background: var(--bg-card-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px;
+  text-align: center;
+}
+.replaces-item .ri-old {
+  font-size: 12px;
+  color: var(--red);
+  text-decoration: line-through;
+  margin-bottom: 6px;
+}
+.replaces-item .ri-arrow {
+  font-size: 16px;
+  color: var(--blue);
+  margin-bottom: 6px;
+  display: block;
+}
+.replaces-item .ri-new {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+/* ── Footer ── */
+.footer {
+  text-align: center;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.footer p { font-size: 12px; color: var(--text-dim); }
+
+/* ── Divider ── */
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 32px 0;
+}
+
+/* ── Quote Block ── */
+.quote-block {
+  background: var(--bg-card);
+  border-left: 3px solid var(--amber);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 20px 24px;
+  margin: 20px 0;
+}
+.quote-block p {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-bright);
+  font-style: italic;
+  line-height: 1.5;
+}
+
+/* ── Mobile tweaks ── */
+@media (max-width: 640px) {
+  .hero h1 { font-size: 24px; }
+  .hero .subtitle { font-size: 15px; }
+  .section h2 { font-size: 18px; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .stat-card .stat-value { font-size: 24px; }
+  .flow { padding: 16px 12px; }
+  .flow-node { min-width: 80px; padding: 10px 10px; }
+  .flow-arrow { width: 20px; }
+  .cta-row { flex-direction: column; }
+  .btn { width: 100%; justify-content: center; }
+}
+
+/* ── Vertical flow diagram (for proposed) ── */
+.vflow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.vflow-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.vflow-row .flow-node { min-width: 90px; }
+.vflow-arrow-down {
+  width: 2px;
+  height: 24px;
+  background: var(--border);
+  position: relative;
+  margin: 4px 0;
+}
+.vflow-arrow-down::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: -4px;
+  border: 5px solid transparent;
+  border-top-color: var(--border);
+}
+.vflow-arrow-down.live { background: var(--blue); }
+.vflow-arrow-down.live::after { border-top-color: var(--blue); }
+
+.vflow-branch {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ── Platform Icon (SVG inline) ── */
+.platform-icon {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* ── Notification mockup ── */
+.notif-mockup {
+  background: var(--bg-card-alt);
+  border: 1px solid var(--green);
+  border-radius: var(--radius-sm);
+  padding: 16px 20px;
+  max-width: 420px;
+  margin: 16px auto;
+}
+.notif-mockup .notif-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.notif-mockup .notif-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+}
+.notif-mockup .notif-source {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--green);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.notif-mockup .notif-body {
+  font-size: 14px;
+  color: var(--text-bright);
+  margin-bottom: 12px;
+}
+.notif-mockup .notif-action {
+  display: inline-block;
+  background: var(--green);
+  color: #000;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: default;
+}
+
+/* ── Separator text ── */
+.sep-text {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 24px 0;
+  font-size: 12px;
+  color: var(--text-dim);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.sep-text::before, .sep-text::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* ── What replaces summary ── */
+.replaces-summary {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+@media (max-width: 640px) { .replaces-summary { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- ═══ HERO ═══ -->
+  <div class="hero">
+    <div class="hero-badge">Field Intelligence Proposal</div>
+    <h1>What if Mary never had to touch<br>4 systems per site visit again?</h1>
+    <p class="subtitle">Replace your Plaud &#8594; Zapier &#8594; Google Drive &#8594; Make &#8594; Claude pipeline with one AI-powered platform running on our own servers &mdash; no middlemen, no Zapier credits, no email bouncing.</p>
+  </div>
+
+  <!-- ═══ SECTION 1: EXECUTIVE SUMMARY ═══ -->
+  <div class="section">
+    <div class="section-label">Section 01</div>
+    <h2>The Problem in Plain English</h2>
+    <p class="section-desc">Every time Jesse or Casey finishes a site visit, Mary spends 15&ndash;20 minutes moving data across four separate platforms. With 1&ndash;3 visits per day, that's up to an hour of manual work she could spend on literally anything else.</p>
+
+    <div class="stats">
+      <div class="stat-card">
+        <div class="stat-value amber">4</div>
+        <div class="stat-label">Systems Mary touches per visit</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value red">15&ndash;20 min</div>
+        <div class="stat-label">Manual work per site visit</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value red">1&ndash;3 hrs</div>
+        <div class="stat-label">Wasted per week</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value green">2 min</div>
+        <div class="stat-label">Target time with JamBot</div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <p>&ldquo;Jesse does a spray foam estimate. Mary receives 4 emails. She opens GoHighLevel, updates the contact. Opens FieldGroove, creates the job. Checks CompanyCam, verifies the project. Reviews a customer email draft, sends it. Logs it all. Repeat 1&ndash;3 times a day.&rdquo;</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ SECTION 2: CURRENT ARCHITECTURE ═══ -->
+  <div class="section">
+    <div class="section-label">Section 02</div>
+    <h2>How It Works Right Now</h2>
+    <p class="section-desc">Five platforms, two automation tools, email-based handoffs, and Mary at the center doing all the real work.</p>
+
+    <div class="flow-container">
+      <div class="flow">
+        <div class="flow-node source">
+          <span class="node-icon">&#127908;</span>
+          <span class="node-label">Plaud</span>
+          <span class="node-sub">Voice Recorder</span>
+        </div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">
+          <span class="node-icon">&#9889;</span>
+          <span class="node-label">Zapier</span>
+          <span class="node-sub">Webhook Relay</span>
+        </div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node bottleneck">
+          <span class="node-icon">&#128193;</span>
+          <span class="node-label">Google Drive</span>
+          <span class="node-sub">File Storage</span>
+        </div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">
+          <span class="node-icon">&#9881;</span>
+          <span class="node-label">Make.com</span>
+          <span class="node-sub">Workflow</span>
+        </div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">
+          <span class="node-icon">&#129302;</span>
+          <span class="node-label">Claude</span>
+          <span class="node-sub">AI Processing</span>
+        </div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node old-replace">
+          <span class="node-sub">+ 2 more platforms Mary touches</span>
+        </div>
+        <div class="flow-arrow manual"></div>
+        <div class="flow-node bottleneck">
+          <span class="node-icon">&#9993;</span>
+          <span class="node-label">4 Emails</span>
+          <span class="node-sub">To Mary</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-accent-red">
+      <h3>&#9888; Bottlenecks</h3>
+      <ul>
+        <li><strong>File-based handoff:</strong> Zapier writes a file to Google Drive, Make watches for it &mdash; fragile, adds latency</li>
+        <li><strong>Email as a workflow tool:</strong> Claude outputs 4 emails that Mary has to read, then manually act on in 3 different systems</li>
+        <li><strong>No direct integration:</strong> Claude can't update GoHighLevel, FieldGroove, or CompanyCam &mdash; it just writes text</li>
+        <li><strong>Two automation platforms:</strong> You're paying for Zapier AND Make.com to relay data that could go direct to a webhook</li>
+        <li><strong>Unnecessary middleman:</strong> We run our own VPS &mdash; no reason to bounce through Zapier, Google Drive, and Make.com when we can receive the webhook directly</li>
+      </ul>
+    </div>
+
+    <div class="card" style="margin-top:16px;">
+      <h3>What Mary Actually Does After Receiving the 4 Emails</h3>
+      <ol style="padding-left:18px; font-size:14px; color:var(--text-dim); line-height:2;">
+        <li>Open GoHighLevel &mdash; update contact info, add tags, move pipeline stage</li>
+        <li>Open FieldGroove &mdash; create a new job, upload specs, assign to crew</li>
+        <li>Open CompanyCam &mdash; verify project exists, link photos</li>
+        <li>Review the customer email draft &mdash; edit if needed, hit send</li>
+        <li>File the sales call analysis for Cory</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ SECTION 3: PROPOSED ARCHITECTURE ═══ -->
+  <div class="section">
+    <div class="section-label">Section 03</div>
+    <h2>JamBot &mdash; One Platform, Full Pipeline</h2>
+    <p class="section-desc">Same Plaud recorders. But instead of bouncing through Zapier, Google Drive, Make, Claude, and 4 emails to Mary &mdash; the recording hits JamBot directly via webhook. JamBot processes everything and pushes the results to FieldGroove or GoHighLevel automatically. No Zapier. No Google Drive. No Make.com.</p>
+
+    <div class="flow-container">
+      <div class="flow">
+        <div class="flow-node source">
+          <span class="node-icon">&#127908;</span>
+          <span class="node-label">Plaud</span>
+          <span class="node-sub">Voice Recorder</span>
+        </div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node target">
+          <span class="node-icon">&#11088;</span>
+          <span class="node-label">JamBot</span>
+          <span class="node-sub">Direct Webhook</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sep-text">JamBot handles everything below automatically</div>
+
+    <div class="vflow">
+      <div class="vflow-row">
+        <div class="flow-node target">
+          <span class="node-label">AI Processing</span>
+          <span class="node-sub">Transcribe + Analyze</span>
+        </div>
+      </div>
+      <div class="vflow-arrow-down live"></div>
+      <div class="vflow-branch">
+        <div class="flow-node" style="border-color:var(--blue);">
+          <span class="node-label">GoHighLevel</span>
+          <span class="node-sub">Auto-update contact + pipeline</span>
+        </div>
+        <div class="flow-node" style="border-color:var(--amber);">
+          <span class="node-label">FieldGroove</span>
+          <span class="node-sub">Auto-create job, specs, schedule</span>
+        </div>
+        <div class="flow-node" style="border-color:var(--green);">
+          <span class="node-label">CompanyCam</span>
+          <span class="node-sub">Auto-link project</span>
+        </div>
+      </div>
+      <div class="vflow-arrow-down live"></div>
+      <div class="vflow-row">
+        <div class="flow-node" style="border-color:var(--blue);">
+          <span class="node-label">Customer Email</span>
+          <span class="node-sub">Auto-draft + queue for review</span>
+        </div>
+      </div>
+      <div class="vflow-arrow-down live"></div>
+      <div class="vflow-row">
+        <div class="flow-node" style="border-color:var(--green);">
+          <span class="node-label">Mary Gets 1 Notification</span>
+          <span class="node-sub">Review &amp; approve. Done.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-accent-green" style="margin-top:24px;">
+      <h3>What JamBot Replaces</h3>
+      <div class="replaces-grid">
+        <div class="replaces-item">
+          <span class="ri-old">Zapier</span>
+          <span class="ri-arrow">&#8595;</span>
+          <span class="ri-new">Direct Webhook</span>
+        </div>
+        <div class="replaces-item">
+          <span class="ri-old">Google Drive</span>
+          <span class="ri-arrow">&#8595;</span>
+          <span class="ri-new">Built-in Storage</span>
+        </div>
+        <div class="replaces-item">
+          <span class="ri-old">Make.com</span>
+          <span class="ri-arrow">&#8595;</span>
+          <span class="ri-new">JamBot Native</span>
+        </div>
+        <div class="replaces-item">
+          <span class="ri-old">Claude API</span>
+          <span class="ri-arrow">&#8595;</span>
+          <span class="ri-new">Built-in AI</span>
+        </div>
+        <div class="replaces-item">
+          <span class="ri-old">4 Emails</span>
+          <span class="ri-arrow">&#8595;</span>
+          <span class="ri-new">1 Notification</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ SECTION 4: INTEGRATION MAP ═══ -->
+  <div class="section">
+    <div class="section-label">Section 04</div>
+    <h2>Integration Checklist &mdash; What We Need From Cory</h2>
+    <p class="section-desc">Some of these you already have set up. Some need API credentials. We handle the wiring.</p>
+
+    <div class="card">
+      <h3>Required Integrations</h3>
+      <ul class="checklist">
+        <li>
+          <span class="check-icon has"></span>
+          <div>
+            <strong style="color:var(--text-bright);">Plaud Direct Webhook</strong><br>
+            Plaud supports direct API integration. We'll configure the recorders to POST transcripts straight to our VPS webhook endpoint &mdash; no Zapier needed. If Plaud's direct API is limited, we can fallback to Zapier as a simple relay, but direct is the goal.
+          </div>
+        </li>
+        <li>
+          <span class="check-icon need"></span>
+          <div>
+            <strong style="color:var(--text-bright);">GoHighLevel API</strong><br>
+            GoHighLevel (GHL) is an all-in-one CRM and marketing platform Kool Foam uses to manage leads, contacts, pipeline stages, tags, and follow-ups. They have a well-documented V2 REST API with OAuth support at marketplace.gohighlevel.com &mdash; contacts, pipelines, messaging, calendars, payments, it's all there. We need API credentials from Cory's GHL account to auto-update contacts, add tags, and move pipeline stages after each site visit.
+          </div>
+        </li>
+        <li>
+          <span class="check-icon need"></span>
+          <div>
+            <strong style="color:var(--text-bright);">FieldGroove Integration</strong><br>
+            FieldGroove is the contractor field service platform Kool Foam uses for job management, estimating, scheduling, dispatching, invoicing, and document storage. It handles the full job lifecycle &mdash; from lead to final invoice. But here's the problem: they don't advertise a public API and there's no documented way for AI to push data in or pull data out automatically. That means your job data is trapped inside their system. Every time you want something AI-powered, you're stuck exporting manually or waiting on them to build a custom integration. With JamBot, you own and control all your data &mdash; every transcript, every job spec, every customer interaction lives in your system with open access. We'd need to work with FieldGroove (or Cory's account rep) to get API or webhook access, or explore their data export options as a workaround.
+          </div>
+        </li>
+        <li>
+          <span class="check-icon need"></span>
+          <div>
+            <strong style="color:var(--text-bright);">CompanyCam API</strong><br>
+            CompanyCam has a documented REST API. We'll use it to auto-verify projects and link photos from site visits. Needs an API token from your CompanyCam account.
+          </div>
+        </li>
+        <li>
+          <span class="check-icon need"></span>
+          <div>
+            <strong style="color:var(--text-bright);">Email Sending Credentials</strong><br>
+            For customer follow-up emails. We can use GHL's built-in email, your existing SMTP, or a dedicated sending service. Whatever you're already using.
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card card-accent-amber" style="margin-top:16px;">
+      <h3>Why No Zapier?</h3>
+      <p>JamBot runs on its own servers with a built-in webhook endpoint. Plaud has direct API and webhook support. There's no reason to pay Zapier to relay data when the recording can come straight to us. This eliminates a monthly subscription, removes a point of failure, and cuts latency. The recording goes: Plaud &#8594; JamBot. That's it.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ SECTION 5: BEFORE vs AFTER ═══ -->
+  <div class="section">
+    <div class="section-label">Section 05</div>
+    <h2>Mary's Day &mdash; Before vs. After</h2>
+    <p class="section-desc">Same number of site visits. Radically different amount of work for Mary.</p>
+
+    <div class="compare-grid">
+      <div class="compare-col before">
+        <h3>&#10060; Before</h3>
+        <ul class="step-list">
+          <li><span class="step-num">01</span> Receive 4 emails from Claude (via Make.com + Zapier relay)</li>
+          <li><span class="step-num">02</span> Open GoHighLevel &mdash; find the contact, update info, add tags, move pipeline stage</li>
+          <li><span class="step-num">03</span> Open FieldGroove &mdash; create a new job, enter all specs from email, assign crew</li>
+          <li><span class="step-num">04</span> Open CompanyCam &mdash; check that the project was created, verify photos linked</li>
+          <li><span class="step-num">05</span> Open email draft &mdash; review the customer follow-up, edit, send</li>
+          <li><span class="step-num">06</span> Forward the sales coaching report to Cory</li>
+          <li><span class="step-num">07</span> File/archive everything so nothing gets lost</li>
+          <li><span class="step-num">&nbsp;</span><em style="color:var(--red); font-weight:600;">Total: 15&ndash;20 minutes per visit</em></li>
+        </ul>
+      </div>
+      <div class="compare-col after">
+        <h3>&#10003; After</h3>
+        <ul class="step-list">
+          <li><span class="step-num">01</span> Receive ONE notification on her dashboard</li>
+          <li><span class="step-num">02</span> Review the processed site visit (contact updated, job created, email queued)</li>
+          <li><span class="step-num">03</span> Click &ldquo;Approve&rdquo; &mdash; customer email sends, Cory gets his coaching report</li>
+          <li><span class="step-num">&nbsp;</span><em style="color:var(--green); font-weight:600;">Total: 2 minutes per visit</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="notif-mockup" style="margin-top:24px;">
+      <div class="notif-header">
+        <span class="notif-dot"></span>
+        <span class="notif-source">Site Visit Processed</span>
+      </div>
+      <div class="notif-body">
+        <strong>Henderson Residence &mdash; Enid, OK</strong><br>
+        Contact updated in GoHighLevel. Job created in FieldGroove. CompanyCam project linked. Customer email drafted and ready to send.
+      </div>
+      <span class="notif-action">Review &amp; Approve</span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ SECTION 6: TIMELINE & COST ═══ -->
+  <div class="section">
+    <div class="section-label">Section 06</div>
+    <h2>Implementation Timeline</h2>
+    <p class="section-desc">Three-week phased rollout. Each phase builds on the last.</p>
+
+    <div class="timeline">
+      <div class="timeline-item phase-1">
+        <div class="tl-header">
+          <span class="tl-phase">Phase 1</span>
+          <span class="tl-time">Week 1</span>
+        </div>
+        <h4>Core Pipeline &mdash; Plaud to AI to CRM</h4>
+        <p>Configure Plaud recorders to POST directly to JamBot's webhook endpoint. Build the AI processing pipeline that transcribes and analyzes site visit recordings in real time. Auto-update GoHighLevel with contact info, tags, and pipeline stages &mdash; or push directly to FieldGroove for job creation. Mary gets a single notification per visit instead of 4 emails.</p>
+      </div>
+      <div class="timeline-item phase-2">
+        <div class="tl-header">
+          <span class="tl-phase">Phase 2</span>
+          <span class="tl-time">Week 2</span>
+        </div>
+        <h4>Job Management &amp; Customer Emails</h4>
+        <p>Integrate FieldGroove for automatic job creation with all specs from the visit. Connect CompanyCam for project verification and photo linking. Build the customer email automation &mdash; drafted by AI, queued for Mary's review, sent on approval.</p>
+      </div>
+      <div class="timeline-item phase-3">
+        <div class="tl-header">
+          <span class="tl-phase">Phase 3</span>
+          <span class="tl-time">Week 3</span>
+        </div>
+        <h4>Dashboard, Testing &amp; Go-Live</h4>
+        <p>Build Mary's review dashboard (this system). Test the full pipeline with real site visit recordings from Jesse and Casey. Train Mary on the new workflow. Go live with production traffic. Cory gets his automated coaching reports.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ═══ SECTION 7: CTA ═══ -->
+  <div class="section">
+    <div class="section-label">Section 07</div>
+    <h2>Let's Get Started</h2>
+    <p class="section-desc">We need API credentials from Cory. We handle everything else &mdash; the AI pipeline, the integrations, Mary's dashboard, testing, and go-live.</p>
+
+    <div class="card card-accent-blue">
+      <h3>What Cory Needs to Provide</h3>
+      <ul>
+        <li><strong>GoHighLevel API key</strong> &mdash; from Settings &gt; Integrations &gt; API</li>
+        <li><strong>FieldGroove access</strong> &mdash; contact their support to request API/webhook access for custom integration, or provide admin login so we can explore their data export options</li>
+        <li><strong>CompanyCam API token</strong> &mdash; from account settings</li>
+        <li><strong>Email sending method</strong> &mdash; GHL email, SMTP credentials, or dedicated service</li>
+        <li><strong>Plaud webhook config</strong> &mdash; we need admin access to configure the direct API endpoint on the recorder accounts</li>
+      </ul>
+    </div>
+
+    <div class="cta-row">
+      <button class="btn btn-primary" onclick="window.parent.postMessage({type:'canvas-action', action:'speak', text:'I want to start the JamBot Field Intelligence implementation for Kool Foam. Let me know what API credentials I need to gather and I will get them.'}, '*')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1v10M4 7l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 13v1h12v-1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Start Implementation
+      </button>
+      <button class="btn btn-secondary" onclick="window.parent.postMessage({type:'canvas-action', action:'speak', text:'I have questions about the JamBot Field Intelligence proposal for Kool Foam. Can you walk me through how this would work for our specific setup?'}, '*')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M8 5.5v0M8 8v3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        Ask Questions
+      </button>
+      <button class="btn btn-amber" onclick="window.parent.postMessage({type:'canvas-action', action:'speak', text:'Show me the current setup details for Kool Foam again &mdash; the existing Plaud, Zapier, Make, Claude workflow.'}, '*')">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 3h14M1 8h14M1 13h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        View Old Setup
+      </button>
+    </div>
+  </div>
+
+  <!-- ═══ FOOTER ═══ -->
+  <div class="footer">
+    <p>Prepared for Kool Foam LLC &mdash; Spray Foam Insulation, Enid, OK</p>
+    <p style="margin-top:6px;">Powered by JamBot</p>
+  </div>
+
+</div>
+</body>
+</html>

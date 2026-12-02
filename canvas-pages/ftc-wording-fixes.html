@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-icon" content="document">
+<title>Alder &amp; Fern Landscape Studio — Studio Dashboard</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&family=Spline+Sans+Mono:wght@400;500&display=swap');
+
+/* ================================================================
+   TERRA — Warm Organic Earthen Light
+   Every color flows through these tokens. Do not hardcode hex
+   values in component rules; extend the palette here instead.
+   ================================================================ */
+:root {
+  --bg: #f6f1e8;
+  --surface: #fdfbf5;
+  --surface-2: #f0e9da;
+  --border: #e5dbc7;
+  --text: #4a3f33;
+  --text-secondary: #7a6c5a;
+  --text-muted: #a3927c;
+  --heading: #2e2620;
+  --brand: #c2410c;
+  --brand-contrast: #ffffff;
+  --accent: #5f7a3d;
+  --success: #3f7d4e;
+  --warning: #a16207;
+  --danger: #b3261e;
+  --scrollbar: #d5c7b0;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 2px 4px rgba(76, 60, 40, 0.05), 0 12px 32px rgba(76, 60, 40, 0.08);
+  --shadow-lift: 0 3px 6px rgba(76, 60, 40, 0.06), 0 18px 44px rgba(76, 60, 40, 0.11);
+  --font-display: 'Epilogue', system-ui, sans-serif;
+  --font-body: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Spline Sans Mono', ui-monospace, 'SF Mono', monospace;
+  /* Derived warm tints — chip/icon backdrops and focus ring */
+  --brand-tint: rgba(194, 65, 12, 0.09);
+  --accent-tint: rgba(95, 122, 61, 0.12);
+  --success-tint: rgba(63, 125, 78, 0.11);
+  --warning-tint: rgba(161, 98, 7, 0.11);
+  --danger-tint: rgba(179, 38, 30, 0.09);
+  --focus-ring: rgba(194, 65, 12, 0.18);
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- Reset & base ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--brand-tint); color: var(--heading); }
+
+/* Scrollbars */
+* { scrollbar-width: thin; scrollbar-color: var(--scrollbar) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: var(--scrollbar); border-radius: 999px; }
+*::-webkit-scrollbar-track { background: transparent; }
+
+a { color: var(--brand); text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+h1 { color: var(--heading); }
+
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring), 0 0 0 1.5px var(--brand);
+  border-radius: var(--radius-sm);
+}
+
+/* ---------- Layout shell ---------- */
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.section { margin-bottom: 34px; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--heading);
+}
+
+.section-hint { font-size: 13px; color: var(--text-muted); }
+
+/* ---------- Entrance animation (opacity/transform only) ---------- */
+@keyframes settle-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.anim {
+  opacity: 0;
+  animation: settle-in 0.5s var(--ease-soft) forwards;
+}
+.d1 { animation-delay: 0.05s; }
+.d2 { animation-delay: 0.11s; }
+.d3 { animation-delay: 0.17s; }
+.d4 { animation-delay: 0.23s; }
+.d5 { animation-delay: 0.29s; }
+.d6 { animation-delay: 0.35s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .anim { animation: none; opacity: 1; transform: none; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ---------- Page header ---------- */
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 26px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 9px;
+}
+
+.eyebrow .leaf { display: inline-flex; color: var(--accent); }
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  color: var(--heading);
+}
+
+.page-subtitle {
+  margin-top: 7px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  max-width: 58ch;
+}
+
+.header-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* ---------- Buttons — pill-shaped, Terra's signature ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.16s var(--ease-soft), border-color 0.16s var(--ease-soft),
+              color 0.16s var(--ease-soft), transform 0.16s var(--ease-soft),
+              box-shadow 0.16s var(--ease-soft);
+  white-space: nowrap;
+}
+.btn svg { flex: none; }
+.btn:active { transform: translateY(0.5px); }
+.btn:focus-visible { border-radius: 999px; }
+
+.btn-primary {
+  background: var(--brand);
+  color: var(--brand-contrast);
+  box-shadow: 0 1px 3px rgba(76, 60, 40, 0.18);
+}
+.btn-primary:hover {
+  background: color-mix(in srgb, var(--brand) 88%, var(--heading));
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-lift);
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--heading);
+  border-color: var(--border);
+  box-shadow: 0 1px 2px rgba(76, 60, 40, 0.05);
+}
+.btn-secondary:hover {
+  background: var(--surface-2);
+  border-color: var(--scrollbar);
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+}
+.btn-ghost:hover { background: var(--surface-2); color: var(--heading); }
+
+.btn-sm { padding: 7px 14px; font-size: 13px; }
+
+/* ---------- Cards ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.card-pad { padding: 24px; }
+
+/* ---------- KPI stat grid ---------- */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.kpi {
+  padding: 22px;
+  transition: transform 0.16s var(--ease-soft), box-shadow 0.16s var(--ease-soft);
+}
+.kpi:hover { transform: translateY(-1px); box-shadow: var(--shadow-lift); }
+
+.kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
+}
+
+.kpi-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.kpi-icon {
+  width: 34px; height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--brand-tint);
+  color: var(--brand);
+}
+.kpi-icon.is-success { background: var(--success-tint); color: var(--success); }
+.kpi-icon.is-warning { background: var(--warning-tint); color: var(--warning); }
+.kpi-icon.is-accent  { background: var(--accent-tint);  color: var(--accent); }
+
+.kpi-value {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--heading);
+}
+
+.kpi-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 9px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+.delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+.delta.up   { color: var(--success); background: var(--success-tint); }
+.delta.down { color: var(--danger);  background: var(--danger-tint); }
+
+/* ---------- Two-column body ---------- */
+.cols {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (min-width: 900px) {
+  .cols { grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); }
+}
+
+/* ---------- Table ---------- */
+.table-card { overflow: hidden; }
+
+.table-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.table-title-wrap { min-width: 0; }
+
+.table-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  color: var(--heading);
+}
+
+.table-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+
+.table-scroll { overflow-x: auto; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  min-width: 560px;
+}
+
+thead th {
+  background: var(--surface-2);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-align: left;
+  padding: 10px 22px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 13px 22px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+  color: var(--text);
+}
+tbody tr:last-child td { border-bottom: none; }
+tbody tr { transition: background 0.14s var(--ease-soft); }
+tbody tr:hover { background: var(--surface-2); }
+
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+td.num { font-family: var(--font-mono); font-size: 13px; color: var(--heading); }
+
+.job-id {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.cell-main { font-weight: 600; color: var(--heading); }
+.cell-sub  { font-size: 12px; color: var(--text-muted); margin-top: 1px; }
+
+/* ---------- Badges ---------- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 4px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.badge::before {
+  content: "";
+  width: 6px; height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+}
+.badge.b-success { color: var(--success); background: var(--success-tint); }
+.badge.b-warning { color: var(--warning); background: var(--warning-tint); }
+.badge.b-danger  { color: var(--danger);  background: var(--danger-tint); }
+.badge.b-info    { color: var(--accent);  background: var(--accent-tint); }
+.badge.b-neutral { color: var(--text-secondary); background: var(--surface-2); }
+
+/* ---------- Progress bars ---------- */
+.progress-row { margin-bottom: 18px; }
+.progress-row:last-child { margin-bottom: 0; }
+
+.progress-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 7px;
+  gap: 12px;
+}
+
+.progress-name { font-size: 13.5px; font-weight: 600; color: var(--heading); }
+
+.progress-pct {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.progress-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--brand);
+  transition: width 0.5s var(--ease-soft);
+}
+.progress-fill.is-success { background: var(--success); }
+.progress-fill.is-warning { background: var(--warning); }
+.progress-fill.is-accent  { background: var(--accent); }
+
+/* ---------- Activity timeline ---------- */
+.activity { list-style: none; }
+
+.activity li {
+  display: flex;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+.activity li:first-child { padding-top: 2px; }
+.activity li:last-child { border-bottom: none; padding-bottom: 2px; }
+
+.act-icon {
+  flex: none;
+  width: 32px; height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--accent-tint);
+  color: var(--accent);
+}
+.act-icon.is-brand   { background: var(--brand-tint);   color: var(--brand); }
+.act-icon.is-success { background: var(--success-tint); color: var(--success); }
+.act-icon.is-warning { background: var(--warning-tint); color: var(--warning); }
+.act-icon.is-danger  { background: var(--danger-tint);  color: var(--danger); }
+
+.act-body { min-width: 0; }
+.act-text { font-size: 13.5px; color: var(--text); }
+.act-text strong { font-weight: 700; color: var(--heading); }
+.act-time { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+/* ---------- Form ---------- */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+@media (min-width: 640px) {
+  .form-row { grid-template-columns: 1.4fr 1fr auto; align-items: end; }
+}
+
+.field label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--heading);
+  margin-bottom: 6px;
+}
+
+.input, .select {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--heading);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  transition: border-color 0.16s var(--ease-soft), box-shadow 0.16s var(--ease-soft);
+}
+.input::placeholder { color: var(--text-muted); }
+.input:hover, .select:hover { border-color: var(--scrollbar); }
+.input:focus, .select:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+.select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%237a6c5a' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+}
+
+.form-hint { font-size: 12px; color: var(--text-muted); margin-top: 10px; }
+
+/* ---------- Card grid (design leads) ---------- */
+.lead-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.lead-card {
+  padding: 22px;
+  transition: transform 0.16s var(--ease-soft), box-shadow 0.16s var(--ease-soft),
+              border-color 0.16s var(--ease-soft);
+}
+.lead-card:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-lift);
+  border-color: var(--scrollbar);
+}
+
+.lead-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.avatar {
+  flex: none;
+  width: 40px; height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--brand-tint);
+  color: var(--brand);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.avatar.is-accent  { background: var(--accent-tint);  color: var(--accent); }
+.avatar.is-success { background: var(--success-tint); color: var(--success); }
+
+.lead-name {
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  color: var(--heading);
+}
+
+.lead-role { font-size: 12.5px; color: var(--text-muted); margin-top: 1px; }
+
+.lead-stats {
+  display: flex;
+  gap: 22px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.lead-stat .v {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--heading);
+}
+.lead-stat .k {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* ---------- Featured card accent (olive top border) ---------- */
+.featured { position: relative; overflow: hidden; }
+.featured::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--accent);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  margin-top: 42px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+.footer .mono { font-family: var(--font-mono); font-size: 11.5px; }
+
+/* ---------- Small-screen refinements ---------- */
+/* Mobile width rule: the host wrapper's 25px safe-area padding is the ONLY
+   horizontal inset on phones. Wrappers/sections get ZERO side padding here;
+   cards keep only a 16px internal pad. Never stack padded containers. */
+@media (max-width: 640px) {
+  .page, .section { padding-left: 0; padding-right: 0; }
+  .card-pad, .kpi, .lead-card { padding: 16px; }
+  .table-toolbar { padding: 14px 16px; }
+  thead th, tbody td { padding-left: 14px; padding-right: 14px; }
+  .kpi-grid, .lead-grid { gap: 12px; }
+}
+
+@media (max-width: 480px) {
+  .page-title { font-size: 23px; }
+  .kpi-value { font-size: 26px; }
+  .header-actions { width: 100%; }
+  .header-actions .btn { flex: 1; }
+}
+</style>
+</head>
+
+<body>
+<div class="page">
+
+  <header class="page-header anim">
+    <div>
+      <span class="eyebrow">
+        <span class="leaf">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        </span>
+        Website wording fixes
+      </span>
+      <h1 class="page-title">Website wording fixes &mdash; koolfoamllc.com</h1>
+      <p class="page-subtitle">Plain-language list of wording changes for the blog, checked against the live site Oct 18, 2026. Nothing here is technical &mdash; each fix quotes what the page says today and what it should say instead.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="kpi-grid">
+      <div class="card kpi anim d1">
+        <div class="kpi-top"><span class="kpi-label">Wording fixes</span></div>
+        <div class="kpi-value">22</div>
+        <div class="kpi-meta">sentences to change</div>
+      </div>
+      <div class="card kpi anim d2">
+        <div class="kpi-top"><span class="kpi-label">Blog pages affected</span></div>
+        <div class="kpi-value">9</div>
+        <div class="kpi-meta">of 12 checked</div>
+      </div>
+      <div class="card kpi anim d3">
+        <div class="kpi-top"><span class="kpi-label">Pages already fine</span></div>
+        <div class="kpi-value">3</div>
+        <div class="kpi-meta">comparisons only, no numbers</div>
+      </div>
+      <div class="card kpi anim d4">
+        <div class="kpi-top"><span class="kpi-label">Most important</span></div>
+        <div class="kpi-value" style="font-size:22px;line-height:1.25;">Tax-credit<br>paragraph</div>
+        <div class="kpi-meta">delete it · expired Dec 2025</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section anim d2">
+    <div class="card card-pad">
+      <div class="section-head" style="margin-bottom:10px;"><h2 class="section-title">Why these changes, in one breath</h2></div>
+      <p style="font-size:14px;color:var(--text);line-height:1.6;margin:0;">
+        Two things need fixing on the blog. First, several posts promise specific R-values “per inch” (like R-6 to R-7). Those numbers only hold for a tested product at a tested thickness, so on a website they read as a guarantee we can’t back up &mdash; the safe wording is a plain comparison plus “we’ll show you the tested value for the exact product in your quote.” Second, one post still advertises a federal tax credit (30% back, up to $1,200) that expired at the end of 2025 &mdash; that paragraph needs to come down. Every quote below was copied from the live site tonight, Oct 18, 2026, so nothing is from memory.
+      </p>
+    </div>
+  </section>
+
+  <section class="section anim d3">
+    <div class="card card-pad anim d1" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 1 of 12</span><h2 class="section-title">Which Foam Type Delivers Better R-Value?</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/spray-foam-insulation-oklahoma-which-foam-type-delivers-better-r-value/</div></div>
+<span class="badge b-warning">1 fix</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Closed-cell spray foam has a larger R-value, usually between R-6 and R-7 per inch, as compared with open-cell spray foam, which has an R-value of approximately R-3.5 to R-3.6 per inch.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Closed-cell spray foam insulates more per inch than open-cell spray foam. Which one is right depends on where it’s being installed and what your building code calls for.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: R-value numbers have to come from testing the exact product at the exact thickness — a range printed on a website can’t back that up.</p>
+</div>
+</div>
+<div class="card card-pad anim d2" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 2 of 12</span><h2 class="section-title">Open Cell vs Closed Cell: Which Do You Need?</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/open-cell-vs-closed-cell-spray-foam-which-one-does-your-oklahoma-home-need/</div></div>
+<span class="badge b-warning">5 fixes</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“It’s softer, lighter, and has an R-value of about R-3.5 to R-3.8 per inch.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">It’s softer, lighter, and insulates a little less per inch than closed cell.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Same reason — drop the specific numbers, keep the plain comparison.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 2 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“It packs an R-value of about R-6 to R-7 per inch — nearly double the insulating power in the same thickness.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">It insulates more per inch than open cell, so it can meet code in a thinner layer.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Specific numbers plus “nearly double” is a performance promise we can’t guarantee for every job.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 3 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Closed cell gives you R-12 to R-21 in that thickness.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Closed cell reaches the code target in a thinner application.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Total-wall numbers vary by product and thickness.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 4 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Open cell in the same space would give you R-7 to R-11.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Open cell needs more thickness to reach the same target.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Same — replace the promised numbers with the plain fact.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 5 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Quick Comparison … R-value: ~R-3.5 to R-3.8 per inch … Closed Cell: R-value: ~R-6 to R-7 per inch”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">In the Quick Comparison list, change both R-value lines to: “R-value: we’ll show you the tested value for the exact product in your quote.”</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: The other list lines (cost, vapor barrier, sound, best-for) can stay as-is.</p>
+</div>
+</div>
+<div class="card card-pad anim d3" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 3 of 12</span><h2 class="section-title">Honest Pros, Cons, and Costs</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/spray-foam-insulation-pros-and-cons-you-need-to-know/</div></div>
+<span class="badge b-warning">1 fix</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“The differences between the two options are as follows: R-value: open-cell provides near R-3.5 to R-3.8 per inch, and closed-cell reaches approximately R-6 to R-7.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">The differences between the two options are as follows: R-value: closed-cell insulates more per inch than open-cell; we’ll quote the tested value for the exact product your project uses.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Numbers out, plain comparison in.</p>
+</div>
+</div>
+<div class="card card-pad anim d4" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 4 of 12</span><h2 class="section-title">Full Thickness Guide</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/spray-foam-thickness-guide-how-much-do-you-need-in-oklahoma/</div></div>
+<span class="badge b-warning">7 fixes</span>
+</div>
+<p style="font-size:13.5px;color:var(--text-secondary);margin:4px 0 10px;">Checked and fine as-is: the code-requirement numbers (R-30–R-60 roofs, R-13–R-20 walls, R-19 floors, R-22–R-30 unvented attics) — those describe what building code asks for, not what our foam promises.</p>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Open-cell foam provides about R-3.7 per inch, while closed-cell foam generally provides around R-6.5 per inch.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Closed-cell foam generally insulates more per inch than open-cell; how much you need depends on the code target for that part of the house.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Per-inch product numbers are the claim the FTC cares about.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 2 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“This can provide roughly R-20 to R-30 of thermal resistance.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">This is typically enough to meet common roof and attic targets.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Keeps the idea, drops the promised numbers.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 3 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“2×4 Stud Wall Cavities: Installing 3.5 inches of low-density foam yields approximately R-13 thermal performance.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">2×4 Stud Wall Cavities: Filling the 3.5-inch cavity with low-density foam is the standard way to meet the R-13 wall target.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: The R-13 is a code target, not a promise — say it that way.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 4 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“2×4 Stud Wall Cavities: Spraying 2.0 inches of high-density material achieves R-13 while adding structural racking strength.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Spraying about 2 inches of high-density material can meet the R-13 wall target while adding structural racking strength.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Same fix.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 5 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“2×6 Stud Wall Cavities: Filling 5.5 inches with low-density foam reaches an impressive R-20 rating.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">2×6 Stud Wall Cavities: Filling the 5.5-inch cavity with low-density foam is the standard way to meet the R-20 wall target.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Same fix.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 6 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Applying about 2 to 3 inches may provide approximately R-13 to R-20, depending on the material used.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Applying about 2 to 3 inches is typically enough to meet wall targets from R-13 to R-20, depending on the material used.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Already hedged — just point it at the code target.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 7 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Two inches of closed-cell spray foam measures exactly two inches deep and delivers an R-value of roughly R-13.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Two inches of closed-cell spray foam measures exactly two inches deep and is a common way to hit the R-13 wall target.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Same fix.</p>
+</div>
+</div>
+<div class="card card-pad anim d5" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 5 of 12</span><h2 class="section-title">How Spray Foam Saves Energy</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/how-spray-foam-insulation-helps-oklahoma-homeowners-save-energy/</div></div>
+<span class="badge b-warning">2 fixes</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Fiberglass offers roughly R-2.9 to R-3.8 per inch and loses effectiveness when air moves through it.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Fiberglass insulates less per inch than spray foam and loses effectiveness when air moves through it.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Drop the numbers, keep the honest comparison.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 2 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Key Advantages: Offers an industry-leading R-value of R-6 to R-7 per inch, adds structural racking strength to wall systems, and acts as a complete water vapor barrier.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Key Advantages: Insulates more per inch than most alternatives (we’ll show the tested value for the product we quote), adds structural racking strength to wall systems, and acts as a complete water vapor barrier.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: “Industry-leading” plus specific numbers is exactly the kind of claim that needs test backing.</p>
+</div>
+</div>
+<div class="card card-pad anim d6" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 6 of 12</span><h2 class="section-title">What Does Spray Foam Cost in Oklahoma?</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/what-does-spray-foam-insulation-cost-in-oklahoma-and-when-does-it-pay-for-itself/</div></div>
+<span class="badge b-warning">2 fixes</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Closed cell costs more because the material itself costs more and it provides a higher R-value per inch (about R-6 to R-7 per inch vs. R-3.5 to R-3.8 for open cell).”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Closed cell costs more because the material itself costs more and it insulates more per inch than open cell.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Numbers out, comparison stays.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 2 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Don’t Forget the Tax Credits … The federal Section 25C Energy Efficient Home Improvement Credit lets you claim 30% of the cost of qualifying insulation improvements, up to a $1,200 annual cap for insulation specifically.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">DELETE the whole paragraph, including the “Don’t Forget the Tax Credits” heading.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: That tax credit expired for products made after Dec 31, 2025. Advertising it in Oct 2026 is an expired-benefit ad — this one is the most important fix on the list.</p>
+</div>
+</div>
+<div class="card card-pad anim d6" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 7 of 12</span><h2 class="section-title">Best Insulation for New Construction</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/what-is-the-best-insulation-for-new-construction-homes-in-oklahoma/</div></div>
+<span class="badge b-warning">1 fix</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Comparison table row: “R-Value Per Inch — ~R-3.2 … ~R-3.7 … ~R-6.5 to R-7.0””</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Change the row to plain words: Fiberglass = “baseline”, Open-cell = “higher than fiberglass”, Closed-cell = “highest of the three”. (Or add a line under the table: “Tested R-values for the exact product we quote are in your estimate.”)</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: A numbers table reads like a lab result; plain words keep the comparison without the claim.</p>
+</div>
+</div>
+<div class="card card-pad anim d6" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 8 of 12</span><h2 class="section-title">What Type of Insulation Is Best?</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/what-type-of-insulation-is-best-for-oklahoma-homes/</div></div>
+<span class="badge b-warning">2 fixes</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“It delivers roughly R-6.5 per inch, sometimes even higher.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">It delivers the most insulation per inch of the options here.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Numbers out.</p>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 2 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“It delivers around R-3.7 per inch on average.”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">It delivers somewhat less per inch than closed cell, but still more than fiberglass.</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: Same.</p>
+</div>
+</div>
+<div class="card card-pad anim d6" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 9 of 12</span><h2 class="section-title">Cut High Energy Bills</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/spray-foam-insulation-fix-high-energy-bills-in-oklahoma-homes/</div></div>
+<span class="badge b-success">checked · ok</span>
+</div>
+<p style="font-size:13.5px;color:var(--text-secondary);margin:4px 0 10px;">Checked live tonight: only says “offers a higher R-value per inch” — a comparison, no numbers. No change needed.</p>
+</div>
+<div class="card card-pad anim d6" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 10 of 12</span><h2 class="section-title">Is It Worth It?</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/is-spray-foam-insulation-worth-it-in-oklahoma-climate/</div></div>
+<span class="badge b-success">checked · ok</span>
+</div>
+<p style="font-size:13.5px;color:var(--text-secondary);margin:4px 0 10px;">Checked live tonight: only says “delivers a higher R-value per inch” — no numbers. No change needed.</p>
+</div>
+<div class="card card-pad anim d6" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 11 of 12</span><h2 class="section-title">Why Choose Spray Foam Over Fiberglass</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/why-choose-a-spray-foam-insulation-company-oklahoma-over-fiberglass/</div></div>
+<span class="badge b-success">checked · ok</span>
+</div>
+<p style="font-size:13.5px;color:var(--text-secondary);margin:4px 0 10px;">Checked live tonight: comparative sentences only (“higher R-value per inch”), no specific numbers. No change needed.</p>
+</div>
+<div class="card card-pad anim d6" style="margin-bottom:18px;">
+<div class="section-head" style="margin-bottom:10px;">
+<div><span class="eyebrow" style="margin-bottom:4px;">Page 12 of 12</span><h2 class="section-title">How Long Does Spray Foam Last?</h2><div class="mono" style="font-size:12px;color:var(--text-muted);">koolfoamllc.com/blog/how-long-does-spray-foam-insulation-last-signs-its-time-for-an-inspection/</div></div>
+<span class="badge b-warning">1 fix</span>
+</div>
+<div style="border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:12px;background:var(--surface-2);">
+<div class="kpi-label" style="margin-bottom:6px;">Fix 1 · what it says now</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;">“Open-Cell Spray Foam … with a lower R-value per inch (typically around R-3.5)”</p>
+<div class="kpi-label" style="margin-bottom:6px;color:var(--success);">Change it to</div>
+<p style="font-size:13.5px;color:var(--text);margin:0 0 10px;font-weight:600;">Open-Cell Spray Foam … with a lower R-value per inch than closed cell</p>
+<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Why: One number to trim; the rest of the bullet list can stay.</p>
+</div>
+</div>
+  </section>
+
+  <footer class="footer anim d6">
+    <span>Checked against the live site Oct 18, 2026 · prepared for the owner · pledge ab5bb9fd (due Oct 22)</span>
+    <span class="mono">koolfoam · terra</span>
+  </footer>
+
+</div>
+</body>
+</html>

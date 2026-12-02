@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "company": {
+    "name": "Kool Foam LLC",
+    "license": "OK Lic #123456",
+    "phone": "(580) 555-0100",
+    "email": "cory@koolfoam.com",
+    "address": "Enid, OK",
+    "baseCity": "Enid",
+    "taxRate": 0.045,
+    "terms": "50% deposit, balance on completion"
+  },
+  "baseRates": {
+    "open_cell": {
+      "perBoardFoot": 0.35,
+      "minJob": 2000
+    },
+    "closed_cell": {
+      "perBoardFoot": 0.65,
+      "minJob": 3000
+    }
+  },
+  "areaMultipliers": {
+    "wall": 1.0,
+    "wall_netted": 1.3,
+    "ceiling": 1.2,
+    "header": 1.5,
+    "special": 1.4
+  },
+  "specialItemPricing": {
+    "door_window_foam": { "perEach": 25 },
+    "porch_ceiling": { "perLinearFt": 8 },
+    "garage_closure": { "perEach": 150 },
+    "sound_isolation_wall": { "perSqFt": 1.50 },
+    "dryer_vent_seal": { "perEach": 35 },
+    "vent_seal": { "perEach": 45 },
+    "pipe_trench_breaker": { "perEach": 200 },
+    "insulation_pillow": { "perEach": 175 }
+  },
+  "travelSurcharges": [
+    { "minMiles": 90, "maxMiles": 150, "surcharge": 250 },
+    { "minMiles": 150, "maxMiles": 250, "surcharge": 500 },
+    { "minMiles": 250, "maxMiles": null, "surcharge": 1000 }
+  ],
+  "volumeDiscounts": [
+    { "minTotal": 15000, "percentOff": 0.05 },
+    { "minTotal": 25000, "percentOff": 0.10 }
+  ]
+}

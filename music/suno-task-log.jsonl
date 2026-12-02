@@ -1,0 +1,126 @@
+{"ts": "2026-07-24T01:34:05+00:00", "event": "submitted", "op": "jingle", "task_id": "15971ff160c1231174a752e9d45f24a1", "title": "Kool Foam Jingle", "style": "country", "prompt": "Kool Foam country instrumental audio logo, [Intro"}
+{"ts": "2026-07-24T01:34:43+00:00", "event": "clip", "suno_id": "c6bc549a-2924-4136-8bf4-956b5016ab8c", "title": "Kool Foam", "duration": 49.64, "leg": "callback"}
+{"ts": "2026-07-24T01:34:43+00:00", "event": "clip", "suno_id": "ec70a773-2241-4388-aeb4-7c586f8d1e7a", "title": "Kool Foam", "duration": 33.04, "leg": "callback"}
+{"ts": "2026-07-24T01:34:44+00:00", "filename": "kool-foam.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "c6bc549a-2924-4136-8bf4-956b5016ab8c", "kind": "song"}
+{"ts": "2026-07-24T01:34:48+00:00", "event": "clip", "task_id": "15971ff160c1231174a752e9d45f24a1", "suno_id": "c6bc549a-2924-4136-8bf4-956b5016ab8c", "title": "Kool Foam", "duration": 49.64, "leg": "poller"}
+{"ts": "2026-07-24T01:34:48+00:00", "event": "clip", "task_id": "15971ff160c1231174a752e9d45f24a1", "suno_id": "ec70a773-2241-4388-aeb4-7c586f8d1e7a", "title": "Kool Foam", "duration": 33.04, "leg": "poller"}
+{"ts": "2026-07-24T01:34:48+00:00", "filename": "kool-foam.mp3", "title": "Kool Foam", "task_id": "15971ff160c1231174a752e9d45f24a1", "suno_id": "c6bc549a-2924-4136-8bf4-956b5016ab8c", "kind": "jingle"}
+{"ts": "2026-07-24T01:52:21+00:00", "event": "submitted", "op": "jingle", "task_id": "7f55c45556beb309a57ba2350a1aeddb", "title": "Kool Foam Jingle", "style": "country", "prompt": "Kool Foam country vocal logo jingle, [Intro"}
+{"ts": "2026-07-24T01:53:15+00:00", "event": "clip", "suno_id": "1069d69c-bbcb-49a1-9b1e-4ebb22df401d", "title": "Kool Foam Ride", "duration": 74.08, "leg": "callback"}
+{"ts": "2026-07-24T01:53:15+00:00", "event": "clip", "suno_id": "f9fa11ce-4530-49d1-9ec6-4582d8e688fe", "title": "Kool Foam Ride", "duration": 74.4, "leg": "callback"}
+{"ts": "2026-07-24T01:53:16+00:00", "filename": "kool-foam-ride.mp3", "title": "Kool Foam Ride", "task_id": "", "suno_id": "1069d69c-bbcb-49a1-9b1e-4ebb22df401d", "kind": "song"}
+{"ts": "2026-07-24T01:53:16+00:00", "event": "clip", "task_id": "7f55c45556beb309a57ba2350a1aeddb", "suno_id": "1069d69c-bbcb-49a1-9b1e-4ebb22df401d", "title": "Kool Foam Ride", "duration": 74.08, "leg": "poller"}
+{"ts": "2026-07-24T01:53:16+00:00", "event": "clip", "task_id": "7f55c45556beb309a57ba2350a1aeddb", "suno_id": "f9fa11ce-4530-49d1-9ec6-4582d8e688fe", "title": "Kool Foam Ride", "duration": 74.4, "leg": "poller"}
+{"ts": "2026-07-24T01:53:16+00:00", "filename": "kool-foam-ride.mp3", "title": "Kool Foam Ride", "task_id": "7f55c45556beb309a57ba2350a1aeddb", "suno_id": "1069d69c-bbcb-49a1-9b1e-4ebb22df401d", "kind": "jingle"}
+{"ts": "2026-07-24T05:57:04+00:00", "event": "submitted", "op": "jingle", "task_id": "1144bfb490c0ded95f0f833252f568fe", "title": "Kool Foam Jingle", "style": "upbeat country jingle,", "prompt": "Kool Foam upbeat country jingle, vocal logo jingle, [Intro"}
+{"ts": "2026-07-24T05:57:44+00:00", "event": "clip", "suno_id": "75510554-c9d1-41b9-87f3-f2fa9f12c3de", "title": "Kool Foam", "duration": 30.0, "leg": "callback"}
+{"ts": "2026-07-24T05:57:44+00:00", "event": "clip", "suno_id": "b43b78ee-7ee6-4ca2-beb3-3040ffb99420", "title": "Kool Foam", "duration": 32.72, "leg": "callback"}
+{"ts": "2026-07-24T05:57:44+00:00", "filename": "kool-foam-2.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "75510554-c9d1-41b9-87f3-f2fa9f12c3de", "kind": "song"}
+{"ts": "2026-07-24T07:02:40+00:00", "event": "submitted", "op": "song", "task_id": "a51f6f744ecc23b212e1fd7aa34991fe", "title": "Kool Foam Hype", "style": "aggressive trap-rock hype anthem, hard-hitting 808 drums, distorted bass, fast hi-hats, gang-vocal crowd chant, huge drop, ~150 BPM", "prompt": "A short, explosive high-energy HYPE ad anthem for Kool Foam. A crowd shouts and chants the name Kool Foam loud on the hook. Fast, aggressive, pumped-up, stadium energy. No slow parts."}
+{"ts": "2026-07-24T07:04:37+00:00", "event": "clip", "suno_id": "76d9252f-3a8e-4364-8cdd-80b2f4d559d9", "title": "Kool Foam", "duration": 41.0, "leg": "callback"}
+{"ts": "2026-07-24T07:04:37+00:00", "event": "clip", "suno_id": "96417414-580d-4fa3-8df4-033f07832acb", "title": "Foam On Fire", "duration": 157.28, "leg": "callback"}
+{"ts": "2026-07-24T07:04:37+00:00", "filename": "kool-foam-3.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "76d9252f-3a8e-4364-8cdd-80b2f4d559d9", "kind": "song"}
+{"ts": "2026-07-25T02:04:03+00:00", "event": "submitted", "op": "jingle", "task_id": "784cfdd94e2c15f4753e514e325ff796", "title": "Kool Foam Jingle", "style": "warm country-tinged corporate", "prompt": "Kool Foam warm country-tinged corporate instrumental audio logo, [Intro"}
+{"ts": "2026-07-25T02:04:21+00:00", "event": "submitted", "op": "jingle", "task_id": "c4b1aef155db760a767fad11f31929e7", "title": "Kool Foam Jingle", "style": "warm country-tinged corporate", "prompt": "Kool Foam warm country-tinged corporate instrumental audio logo, [Intro"}
+{"ts": "2026-07-25T02:04:42+00:00", "event": "clip", "suno_id": "cd716d07-70ae-4763-a04a-9a63a21b9674", "title": "Kool Foam Jingle", "duration": 8.12, "leg": "callback"}
+{"ts": "2026-07-25T02:04:42+00:00", "event": "clip", "suno_id": "844b7e12-2f16-4597-998b-04afc784d8d8", "title": "Kool Foam Jingle", "duration": 8.12, "leg": "callback"}
+{"ts": "2026-07-25T02:04:43+00:00", "event": "submitted", "op": "jingle", "task_id": "7a9583133d3ecb9d444dd8940d2215b9", "title": "Kool Foam Jingle", "style": "warm country-tinged corporate", "prompt": "Kool Foam warm country-tinged corporate instrumental audio logo, [Intro"}
+{"ts": "2026-07-25T02:04:43+00:00", "filename": "kool-foam-jingle.mp3", "title": "Kool Foam Jingle", "task_id": "", "suno_id": "cd716d07-70ae-4763-a04a-9a63a21b9674", "kind": "song"}
+{"ts": "2026-07-25T02:05:04+00:00", "event": "clip", "suno_id": "a60ee9ff-30f3-4363-bb59-d659a2393535", "title": "Kool Foam Jingle", "duration": 9.96, "leg": "callback"}
+{"ts": "2026-07-25T02:05:04+00:00", "event": "clip", "suno_id": "85358d9d-c34d-4cea-b28f-ce5f746ec5e3", "title": "Kool Foam Jingle", "duration": 17.84, "leg": "callback"}
+{"ts": "2026-07-25T02:05:04+00:00", "event": "submitted", "op": "jingle", "task_id": "bc9c73990a41f5c713564e7d08ae7e0b", "title": "Kool Foam Jingle", "style": "warm country-tinged corporate", "prompt": "Kool Foam warm country-tinged corporate instrumental audio logo, [Intro"}
+{"ts": "2026-07-25T02:05:04+00:00", "filename": "kool-foam-jingle-2.mp3", "title": "Kool Foam Jingle", "task_id": "", "suno_id": "a60ee9ff-30f3-4363-bb59-d659a2393535", "kind": "song"}
+{"ts": "2026-07-25T02:05:17+00:00", "event": "clip", "suno_id": "140875a8-ed9d-4b2b-92c1-62eea311895b", "title": "Kool Foam", "duration": 25.56, "leg": "callback"}
+{"ts": "2026-07-25T02:05:17+00:00", "event": "clip", "suno_id": "7ecab6ca-9e0c-42cd-8445-7c24cc8dfd84", "title": "Kool Foam", "duration": 36.76, "leg": "callback"}
+{"ts": "2026-07-25T02:05:18+00:00", "filename": "kool-foam-4.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "140875a8-ed9d-4b2b-92c1-62eea311895b", "kind": "song"}
+{"ts": "2026-07-25T02:05:40+00:00", "event": "clip", "suno_id": "6e38a02c-baca-49c0-b015-5bbe2e758fc0", "duration": 19.96, "leg": "callback"}
+{"ts": "2026-07-25T02:05:40+00:00", "event": "clip", "suno_id": "b905ebbd-d9d5-415c-8223-f823fb1387c4", "duration": 24.84, "leg": "callback"}
+{"ts": "2026-07-25T02:05:40+00:00", "filename": "generated-track.mp3", "title": "Generated Track", "task_id": "", "suno_id": "6e38a02c-baca-49c0-b015-5bbe2e758fc0", "kind": "song"}
+{"ts": "2026-07-25T05:32:03+00:00", "event": "submitted", "op": "song", "task_id": "75a23c8ae5a9134303cb9290217d3ceb", "title": "koolj1", "style": "warm country anthem, spoken clarity"}
+{"ts": "2026-07-25T05:32:24+00:00", "event": "clip", "suno_id": "62be9d42-cad7-4db4-ac91-a128456b2064", "title": "koolj1", "duration": 14.72, "leg": "callback"}
+{"ts": "2026-07-25T05:32:24+00:00", "event": "clip", "suno_id": "44b80188-51f6-44b5-b2e1-fa8e96c5025f", "title": "koolj1", "duration": 12.52, "leg": "callback"}
+{"ts": "2026-07-25T05:32:25+00:00", "filename": "koolj1.mp3", "title": "koolj1", "task_id": "", "suno_id": "62be9d42-cad7-4db4-ac91-a128456b2064", "kind": "song"}
+{"ts": "2026-07-25T05:32:30+00:00", "event": "submitted", "op": "song", "task_id": "c6f3dbd96a46f0e6fb46a73f9747b780", "title": "koolj2", "style": "clear acoustic anthem, crisp diction"}
+{"ts": "2026-07-25T05:32:54+00:00", "event": "clip", "suno_id": "43ef7834-60d3-4f6f-9224-9cbe8e417f38", "title": "koolj2", "duration": 19.72, "leg": "callback"}
+{"ts": "2026-07-25T05:32:54+00:00", "event": "clip", "suno_id": "2c905591-6bc2-4834-9cb7-f3f0bf31eb84", "title": "koolj2", "duration": 9.04, "leg": "callback"}
+{"ts": "2026-07-25T05:32:54+00:00", "filename": "koolj2.mp3", "title": "koolj2", "task_id": "", "suno_id": "43ef7834-60d3-4f6f-9224-9cbe8e417f38", "kind": "song"}
+{"ts": "2026-07-30T21:30:46+00:00", "event": "submitted", "op": "song", "task_id": "af44953a684d0f9fa97603147ebe03aa", "style": "southern rock anthem, slow tempo, clear powerful male vocals, electric guitar"}
+{"ts": "2026-07-30T21:32:37+00:00", "event": "clip", "suno_id": "6b0f21f3-c28f-4401-a2e5-c5c59ac7462b", "title": "Kool Foam", "duration": 17.64, "leg": "callback"}
+{"ts": "2026-07-30T21:32:37+00:00", "event": "clip", "suno_id": "84943f4e-701e-4801-b4b4-f31f6f32d975", "title": "Kool Foam", "duration": 14.52, "leg": "callback"}
+{"ts": "2026-07-30T21:32:38+00:00", "filename": "kool-foam-5.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "6b0f21f3-c28f-4401-a2e5-c5c59ac7462b", "kind": "song"}
+{"ts": "2026-07-30T21:32:38+00:00", "event": "clip", "task_id": "af44953a684d0f9fa97603147ebe03aa", "suno_id": "6b0f21f3-c28f-4401-a2e5-c5c59ac7462b", "title": "Kool Foam", "duration": 17.64, "leg": "poller"}
+{"ts": "2026-07-30T21:32:38+00:00", "event": "clip", "task_id": "af44953a684d0f9fa97603147ebe03aa", "suno_id": "84943f4e-701e-4801-b4b4-f31f6f32d975", "title": "Kool Foam", "duration": 14.52, "leg": "poller"}
+{"ts": "2026-07-30T21:32:38+00:00", "filename": "kool-foam-5.mp3", "title": "Kool Foam", "task_id": "af44953a684d0f9fa97603147ebe03aa", "suno_id": "6b0f21f3-c28f-4401-a2e5-c5c59ac7462b", "kind": "song"}
+{"ts": "2026-07-30T21:32:38+00:00", "event": "submitted", "op": "song", "task_id": "c8cb5d547788da21b66b583157f9cff9", "style": "upbeat country rock, clear male vocals, catchy, bright"}
+{"ts": "2026-07-30T21:34:02+00:00", "event": "clip", "suno_id": "8e6e60cf-548f-42cd-8eee-84b7d140b10b", "title": "Kool Foam", "duration": 14.48, "leg": "callback"}
+{"ts": "2026-07-30T21:34:02+00:00", "event": "clip", "suno_id": "5c8c168e-4cca-4033-b564-349ddb083fe4", "title": "Kool Foam", "duration": 13.0, "leg": "callback"}
+{"ts": "2026-07-30T21:34:02+00:00", "filename": "kool-foam-6.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "8e6e60cf-548f-42cd-8eee-84b7d140b10b", "kind": "song"}
+{"ts": "2026-07-30T21:34:10+00:00", "event": "clip", "task_id": "c8cb5d547788da21b66b583157f9cff9", "suno_id": "8e6e60cf-548f-42cd-8eee-84b7d140b10b", "title": "Kool Foam", "duration": 14.48, "leg": "poller"}
+{"ts": "2026-07-30T21:34:10+00:00", "event": "clip", "task_id": "c8cb5d547788da21b66b583157f9cff9", "suno_id": "5c8c168e-4cca-4033-b564-349ddb083fe4", "title": "Kool Foam", "duration": 13.0, "leg": "poller"}
+{"ts": "2026-07-30T21:34:10+00:00", "filename": "kool-foam-6.mp3", "title": "Kool Foam", "task_id": "c8cb5d547788da21b66b583157f9cff9", "suno_id": "8e6e60cf-548f-42cd-8eee-84b7d140b10b", "kind": "song"}
+{"ts": "2026-07-30T21:34:10+00:00", "event": "submitted", "op": "song", "task_id": "26930b15f0c2afb941e9e77e6f096327", "style": "warm bluesy soul, clear female vocals, soulful, slow and clear"}
+{"ts": "2026-07-30T21:35:07+00:00", "event": "clip", "suno_id": "206d06a4-374b-467a-abbc-a05c351c4969", "title": "Kool Foam", "duration": 13.6, "leg": "callback"}
+{"ts": "2026-07-30T21:35:07+00:00", "event": "clip", "suno_id": "027dd95d-7da0-424e-8eaf-5caff2b09106", "title": "Kool Foam", "duration": 13.88, "leg": "callback"}
+{"ts": "2026-07-30T21:35:07+00:00", "filename": "kool-foam-7.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "206d06a4-374b-467a-abbc-a05c351c4969", "kind": "song"}
+{"ts": "2026-07-30T21:35:11+00:00", "event": "clip", "task_id": "26930b15f0c2afb941e9e77e6f096327", "suno_id": "206d06a4-374b-467a-abbc-a05c351c4969", "title": "Kool Foam", "duration": 13.6, "leg": "poller"}
+{"ts": "2026-07-30T21:35:11+00:00", "event": "clip", "task_id": "26930b15f0c2afb941e9e77e6f096327", "suno_id": "027dd95d-7da0-424e-8eaf-5caff2b09106", "title": "Kool Foam", "duration": 13.88, "leg": "poller"}
+{"ts": "2026-07-30T21:35:11+00:00", "filename": "kool-foam-7.mp3", "title": "Kool Foam", "task_id": "26930b15f0c2afb941e9e77e6f096327", "suno_id": "206d06a4-374b-467a-abbc-a05c351c4969", "kind": "song"}
+{"ts": "2026-07-30T21:35:11+00:00", "event": "submitted", "op": "jingle", "task_id": "73ae19352710e145c37b27c526adc3bf", "title": "Kool Foam Jingle", "style": "southern rock, driving", "prompt": "Kool Foam southern rock, driving instrumental audio logo, [Intro"}
+{"ts": "2026-07-30T21:35:51+00:00", "event": "clip", "suno_id": "b5fc7f61-ae4e-4009-8bd0-d10ac3c3fe1b", "title": "Kool Foam Run", "duration": 34.52, "leg": "callback"}
+{"ts": "2026-07-30T21:35:51+00:00", "event": "clip", "suno_id": "655cede9-f4b7-4186-8172-ac6e690d70e1", "title": "Kool Foam Run", "duration": 34.96, "leg": "callback"}
+{"ts": "2026-07-30T21:35:51+00:00", "filename": "kool-foam-run.mp3", "title": "Kool Foam Run", "task_id": "", "suno_id": "b5fc7f61-ae4e-4009-8bd0-d10ac3c3fe1b", "kind": "song"}
+{"ts": "2026-07-30T21:35:52+00:00", "event": "clip", "task_id": "73ae19352710e145c37b27c526adc3bf", "suno_id": "b5fc7f61-ae4e-4009-8bd0-d10ac3c3fe1b", "title": "Kool Foam Run", "duration": 34.52, "leg": "poller"}
+{"ts": "2026-07-30T21:35:52+00:00", "event": "clip", "task_id": "73ae19352710e145c37b27c526adc3bf", "suno_id": "655cede9-f4b7-4186-8172-ac6e690d70e1", "title": "Kool Foam Run", "duration": 34.96, "leg": "poller"}
+{"ts": "2026-07-30T21:35:52+00:00", "filename": "kool-foam-run.mp3", "title": "Kool Foam Run", "task_id": "73ae19352710e145c37b27c526adc3bf", "suno_id": "b5fc7f61-ae4e-4009-8bd0-d10ac3c3fe1b", "kind": "jingle"}
+{"ts": "2026-07-30T22:06:19+00:00", "event": "submitted", "op": "song", "task_id": "5788753dfc819cc940cccabd7d15f298", "style": "big anthem country rock chorus, loud clear male group vocals up front, catchy singalong hook"}
+{"ts": "2026-07-30T22:06:41+00:00", "event": "clip", "suno_id": "223cb285-fa9a-4fa7-a1a0-c2194879da2c", "title": "Kool Foam", "duration": 12.72, "leg": "callback"}
+{"ts": "2026-07-30T22:06:41+00:00", "event": "clip", "suno_id": "ec0cbe8e-b9ce-42ec-aaf6-c0aa69ea8730", "title": "Kool Foam", "duration": 19.0, "leg": "callback"}
+{"ts": "2026-07-30T22:06:41+00:00", "filename": "kool-foam-8.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "223cb285-fa9a-4fa7-a1a0-c2194879da2c", "kind": "song"}
+{"ts": "2026-07-30T22:06:49+00:00", "event": "clip", "task_id": "5788753dfc819cc940cccabd7d15f298", "suno_id": "223cb285-fa9a-4fa7-a1a0-c2194879da2c", "title": "Kool Foam", "duration": 12.72, "leg": "poller"}
+{"ts": "2026-07-30T22:06:49+00:00", "event": "clip", "task_id": "5788753dfc819cc940cccabd7d15f298", "suno_id": "ec0cbe8e-b9ce-42ec-aaf6-c0aa69ea8730", "title": "Kool Foam", "duration": 19.0, "leg": "poller"}
+{"ts": "2026-07-30T22:06:49+00:00", "filename": "kool-foam-8.mp3", "title": "Kool Foam", "task_id": "5788753dfc819cc940cccabd7d15f298", "suno_id": "223cb285-fa9a-4fa7-a1a0-c2194879da2c", "kind": "song"}
+{"ts": "2026-07-30T22:06:49+00:00", "event": "submitted", "op": "song", "task_id": "89ed6c3525ae5cf5393111cf64dbc927", "style": "upbeat arena rock chant, powerful clear male lead vocals, gang vocals, driving"}
+{"ts": "2026-07-30T22:07:14+00:00", "event": "clip", "suno_id": "ebb851ea-5d4d-4413-8904-d79e6f6ea431", "title": "Kool Foam", "duration": 14.52, "leg": "callback"}
+{"ts": "2026-07-30T22:07:14+00:00", "event": "clip", "suno_id": "02a2cd9f-b007-44cf-ae17-2a92a5b542c1", "title": "Kool Foam", "duration": 14.72, "leg": "callback"}
+{"ts": "2026-07-30T22:07:14+00:00", "filename": "kool-foam-9.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "ebb851ea-5d4d-4413-8904-d79e6f6ea431", "kind": "song"}
+{"ts": "2026-07-30T22:07:19+00:00", "event": "clip", "task_id": "89ed6c3525ae5cf5393111cf64dbc927", "suno_id": "ebb851ea-5d4d-4413-8904-d79e6f6ea431", "title": "Kool Foam", "duration": 14.52, "leg": "poller"}
+{"ts": "2026-07-30T22:07:19+00:00", "event": "clip", "task_id": "89ed6c3525ae5cf5393111cf64dbc927", "suno_id": "02a2cd9f-b007-44cf-ae17-2a92a5b542c1", "title": "Kool Foam", "duration": 14.72, "leg": "poller"}
+{"ts": "2026-07-30T22:07:19+00:00", "filename": "kool-foam-9.mp3", "title": "Kool Foam", "task_id": "89ed6c3525ae5cf5393111cf64dbc927", "suno_id": "ebb851ea-5d4d-4413-8904-d79e6f6ea431", "kind": "song"}
+{"ts": "2026-07-30T22:07:20+00:00", "event": "submitted", "op": "song", "task_id": "86462910533de0ee64bfca917ca5e934", "style": "bright pop rock, clear catchy female lead vocals up front, singalong, punchy"}
+{"ts": "2026-07-30T22:08:05+00:00", "event": "clip", "suno_id": "bf555f15-8ace-49e8-b45b-eaf9663feb98", "title": "Kool Foam", "duration": 13.84, "leg": "callback"}
+{"ts": "2026-07-30T22:08:05+00:00", "event": "clip", "suno_id": "1f4bad6a-a8d2-4078-9407-53823d958a74", "title": "Kool Foam", "duration": 9.64, "leg": "callback"}
+{"ts": "2026-07-30T22:08:05+00:00", "filename": "kool-foam-10.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "bf555f15-8ace-49e8-b45b-eaf9663feb98", "kind": "song"}
+{"ts": "2026-07-30T22:08:10+00:00", "event": "clip", "task_id": "86462910533de0ee64bfca917ca5e934", "suno_id": "bf555f15-8ace-49e8-b45b-eaf9663feb98", "title": "Kool Foam", "duration": 13.84, "leg": "poller"}
+{"ts": "2026-07-30T22:08:10+00:00", "event": "clip", "task_id": "86462910533de0ee64bfca917ca5e934", "suno_id": "1f4bad6a-a8d2-4078-9407-53823d958a74", "title": "Kool Foam", "duration": 9.64, "leg": "poller"}
+{"ts": "2026-07-30T22:08:10+00:00", "filename": "kool-foam-10.mp3", "title": "Kool Foam", "task_id": "86462910533de0ee64bfca917ca5e934", "suno_id": "bf555f15-8ace-49e8-b45b-eaf9663feb98", "kind": "song"}
+{"ts": "2026-07-30T22:09:08+00:00", "event": "submitted", "op": "song", "task_id": "cbe75407d4933591db63c17e2d08ca6f", "style": "upbeat country rock anthem, clear bright female lead vocals up front, catchy singalong, fiddle and electric guitar"}
+{"ts": "2026-07-30T22:10:19+00:00", "event": "clip", "suno_id": "6d0120de-cbcd-4bca-9706-87087e482dde", "title": "Kool Foam", "duration": 20.88, "leg": "callback"}
+{"ts": "2026-07-30T22:10:19+00:00", "event": "clip", "suno_id": "e3236eac-1e1b-4e82-9a5f-c162e2381f0f", "title": "Kool Foam", "duration": 14.64, "leg": "callback"}
+{"ts": "2026-07-30T22:10:20+00:00", "filename": "kool-foam-11.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "6d0120de-cbcd-4bca-9706-87087e482dde", "kind": "song"}
+{"ts": "2026-07-30T22:10:20+00:00", "event": "clip", "task_id": "cbe75407d4933591db63c17e2d08ca6f", "suno_id": "6d0120de-cbcd-4bca-9706-87087e482dde", "title": "Kool Foam", "duration": 20.88, "leg": "poller"}
+{"ts": "2026-07-30T22:10:20+00:00", "event": "clip", "task_id": "cbe75407d4933591db63c17e2d08ca6f", "suno_id": "e3236eac-1e1b-4e82-9a5f-c162e2381f0f", "title": "Kool Foam", "duration": 14.64, "leg": "poller"}
+{"ts": "2026-07-30T22:10:20+00:00", "filename": "kool-foam-11.mp3", "title": "Kool Foam", "task_id": "cbe75407d4933591db63c17e2d08ca6f", "suno_id": "6d0120de-cbcd-4bca-9706-87087e482dde", "kind": "song"}
+{"ts": "2026-07-31T00:41:28+00:00", "event": "submitted", "op": "jingle", "task_id": "d114218eb450c3f3a27e66b0533eb1ba", "title": "JamFlow Jingle", "style": "minimal tech documentary", "prompt": "JamFlow minimal tech documentary instrumental audio logo, [Intro"}
+{"ts": "2026-07-31T00:43:26+00:00", "event": "clip", "suno_id": "90d9748b-88d5-4da9-b34f-90db15edd17c", "title": "JamFlow Pulse", "duration": 224.8, "leg": "callback"}
+{"ts": "2026-07-31T00:43:26+00:00", "event": "clip", "suno_id": "46f63ee1-1a7e-4caf-bc6f-4b891b181512", "title": "JamFlow Pulse", "duration": 164.96, "leg": "callback"}
+{"ts": "2026-07-31T00:43:26+00:00", "filename": "jamflow-pulse.mp3", "title": "JamFlow Pulse", "task_id": "", "suno_id": "90d9748b-88d5-4da9-b34f-90db15edd17c", "kind": "song"}
+{"ts": "2026-07-31T00:43:29+00:00", "event": "clip", "task_id": "d114218eb450c3f3a27e66b0533eb1ba", "suno_id": "90d9748b-88d5-4da9-b34f-90db15edd17c", "title": "JamFlow Pulse", "duration": 224.8, "leg": "poller"}
+{"ts": "2026-07-31T00:43:29+00:00", "event": "clip", "task_id": "d114218eb450c3f3a27e66b0533eb1ba", "suno_id": "46f63ee1-1a7e-4caf-bc6f-4b891b181512", "title": "JamFlow Pulse", "duration": 164.96, "leg": "poller"}
+{"ts": "2026-07-31T00:43:29+00:00", "filename": "jamflow-pulse.mp3", "title": "JamFlow Pulse", "task_id": "d114218eb450c3f3a27e66b0533eb1ba", "suno_id": "90d9748b-88d5-4da9-b34f-90db15edd17c", "kind": "jingle"}
+{"ts": "2026-08-01T08:06:30+00:00", "event": "submitted", "op": "jingle", "task_id": "ec4dba635fb655e1fd1e1e98c8486bd0", "title": "Kool Foam Jingle", "style": "whimsical heartwarming orchestral", "prompt": "Kool Foam whimsical heartwarming orchestral instrumental audio logo, [Intro"}
+{"ts": "2026-08-01T08:07:14+00:00", "event": "clip", "suno_id": "3546db26-ed96-464b-b1bd-47685f07bb7a", "title": "Kool Foam Fanfare", "duration": 9.72, "leg": "callback"}
+{"ts": "2026-08-01T08:07:14+00:00", "event": "clip", "suno_id": "4a20eece-711e-407e-9f63-6d5b64070969", "title": "Kool Foam Fanfare", "duration": 9.76, "leg": "callback"}
+{"ts": "2026-08-01T08:07:14+00:00", "filename": "kool-foam-fanfare.mp3", "title": "Kool Foam Fanfare", "task_id": "", "suno_id": "3546db26-ed96-464b-b1bd-47685f07bb7a", "kind": "song"}
+{"ts": "2026-08-01T08:07:18+00:00", "event": "clip", "task_id": "ec4dba635fb655e1fd1e1e98c8486bd0", "suno_id": "3546db26-ed96-464b-b1bd-47685f07bb7a", "title": "Kool Foam Fanfare", "duration": 9.72, "leg": "poller"}
+{"ts": "2026-08-01T08:07:18+00:00", "event": "clip", "task_id": "ec4dba635fb655e1fd1e1e98c8486bd0", "suno_id": "4a20eece-711e-407e-9f63-6d5b64070969", "title": "Kool Foam Fanfare", "duration": 9.76, "leg": "poller"}
+{"ts": "2026-08-01T08:07:18+00:00", "filename": "kool-foam-fanfare.mp3", "title": "Kool Foam Fanfare", "task_id": "ec4dba635fb655e1fd1e1e98c8486bd0", "suno_id": "3546db26-ed96-464b-b1bd-47685f07bb7a", "kind": "jingle"}
+{"ts": "2026-08-01T08:07:49+00:00", "event": "submitted", "op": "jingle", "task_id": "a0665d34879d1ae52a71bf0e2eb279d9", "title": "Kool Foam Jingle", "style": "extended full-length whimsical", "prompt": "Kool Foam extended full-length whimsical instrumental audio logo, [Intro"}
+{"ts": "2026-08-01T08:08:44+00:00", "event": "clip", "suno_id": "13de232c-a1af-4285-a53b-b9d2932349d4", "title": "Kool Foam", "duration": 9.96, "leg": "callback"}
+{"ts": "2026-08-01T08:08:44+00:00", "event": "clip", "suno_id": "549975f0-ebf7-4b10-a3f4-1d6a00843254", "title": "Kool Foam", "duration": 9.68, "leg": "callback"}
+{"ts": "2026-08-01T08:08:44+00:00", "filename": "kool-foam-12.mp3", "title": "Kool Foam", "task_id": "", "suno_id": "13de232c-a1af-4285-a53b-b9d2932349d4", "kind": "song"}
+{"ts": "2026-08-01T08:08:50+00:00", "event": "clip", "task_id": "a0665d34879d1ae52a71bf0e2eb279d9", "suno_id": "13de232c-a1af-4285-a53b-b9d2932349d4", "title": "Kool Foam", "duration": 9.96, "leg": "poller"}
+{"ts": "2026-08-01T08:08:50+00:00", "event": "clip", "task_id": "a0665d34879d1ae52a71bf0e2eb279d9", "suno_id": "549975f0-ebf7-4b10-a3f4-1d6a00843254", "title": "Kool Foam", "duration": 9.68, "leg": "poller"}
+{"ts": "2026-08-01T08:08:50+00:00", "filename": "kool-foam-12.mp3", "title": "Kool Foam", "task_id": "a0665d34879d1ae52a71bf0e2eb279d9", "suno_id": "13de232c-a1af-4285-a53b-b9d2932349d4", "kind": "jingle"}
+{"ts": "2026-08-03T00:00:38+00:00", "event": "submitted", "op": "sfx", "task_id": "c645e7aa396eacdbe7062f6279eb42f0", "title": "storybook-winter-bed", "prompt": "warm whimsical storybook orchestral bed, cozy winter, gentle celesta, soft pizzicato strings, light sleigh bells, tender and hopeful, family animated movie underscore, no vocals"}
+{"ts": "2026-08-03T00:01:40+00:00", "event": "clip", "task_id": "c645e7aa396eacdbe7062f6279eb42f0", "suno_id": "bc97b0c5-8694-4944-a094-1690ec74753c", "title": "warm whimsical storybook orchestral bed, cozy winter, gentle celesta, soft pi...", "duration": 10.4, "leg": "poller"}
+{"ts": "2026-08-03T00:01:40+00:00", "event": "clip", "task_id": "c645e7aa396eacdbe7062f6279eb42f0", "suno_id": "42d33cc0-f862-4861-b005-67097818676e", "title": "warm whimsical storybook orchestral bed, cozy winter, gentle celesta, soft pi...", "duration": 11.72, "leg": "poller"}

@@ -1,0 +1,65 @@
+{
+  "company": {
+    "name": "",
+    "phone": "",
+    "address": "",
+    "website": "",
+    "google_business_url": "",
+    "review_link": "",
+    "services": [],
+    "service_area": [],
+    "service_area_zip_codes": []
+  },
+  "technicians": [
+    {
+      "name": "",
+      "phone": "",
+      "skills": [],
+      "schedule": "mon-fri 8am-5pm",
+      "max_jobs_per_day": 6,
+      "on_call": false
+    }
+  ],
+  "business_hours": {
+    "regular": "Mon-Fri 8:00-18:00, Sat 9:00-14:00",
+    "emergency": "24/7",
+    "timezone": "America/Phoenix"
+  },
+  "follow_up": {
+    "satisfaction_check_delay_hours": 24,
+    "review_request_delay_days": 3,
+    "referral_offer_delay_days": 7,
+    "maintenance_pitch_delay_days": 21,
+    "quiet_hours": { "start": "21:00", "end": "09:00" },
+    "max_attempts": {
+      "satisfaction_check": 3,
+      "review_request": 2,
+      "referral_offer": 1,
+      "maintenance_pitch": 1
+    },
+    "referral_incentive": "$50 off next service",
+    "maintenance_plan_price": "$29/month",
+    "maintenance_plan_benefits": "Annual inspection, priority scheduling, 15% off repairs"
+  },
+  "estimate_followup": {
+    "hot_threshold_days": 3,
+    "warm_threshold_days": 7,
+    "cold_threshold_days": 30,
+    "high_value_threshold": 2000,
+    "booking_incentive": "10% off if booked this week",
+    "financing_available": false,
+    "warranty_years": 1,
+    "differentiators": ["licensed & insured", "same-day service", "satisfaction guarantee"]
+  },
+  "briefing": {
+    "enabled": false,
+    "morning_briefing_time": "07:30",
+    "auto_daily_close": true
+  },
+  "reviews": {
+    "auto_check": true,
+    "check_frequency_per_day": 2,
+    "auto_draft_responses": true,
+    "require_owner_approval": true
+  }
+}
