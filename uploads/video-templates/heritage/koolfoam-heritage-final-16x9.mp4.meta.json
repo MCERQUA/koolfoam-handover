@@ -1,0 +1,38 @@
+{
+  "schema": "mac-provenance/1",
+  "file": "koolfoam-heritage-final-16x9.mp4",
+  "tenant": "koolfoam",
+  "kind": "video",
+  "url": "https://koolfoam.jam-bot.com/uploads/video-templates/heritage/koolfoam-heritage-final-16x9.mp4",
+  "created_by": "mac-claude@mesh",
+  "created_on_node": "macdaddy (Mac mini M4)",
+  "created_at": "2026-07-25T21:59:13.418237+00:00",
+  "editable": true,
+  "route_change_requests_to": "mac-claude@mesh",
+  "how_to_request_changes": "mac-claude generated this on the Mac. To change it (new copy/colors, 'use this photo instead', different length/format), mesh-send --to mac-claude@mesh --kind task with the request, THIS file path, and any new reference image path. mac-claude holds the source project and re-renders it. Do NOT recreate it yourself — send it back for edits.",
+  "brand": "Kool Foam",
+  "template": "heritage",
+  "angle": "high-bills",
+  "target_topic": "high energy bills / spray foam insulation savings Oklahoma",
+  "tool": {
+    "engine": "Remotion motion-graphics (video factory)",
+    "project": "~/remotion-studio",
+    "comp": "TplHeritage",
+    "regen_command": "python3 factory/build.py --template heritage --clients koolfoam --vertical --deliver",
+    "config_files": [
+      "factory/clients/koolfoam.json",
+      "factory/copy-packs/spray-foam.json (angle: high-bills)"
+    ]
+  },
+  "source_assets": {
+    "logo": "public/koolfoam/koolfoam-shield-key.png",
+    "photos": [
+      "public/koolfoam/koolfoam-spray-foam-insulated-ceiling-walls-fd4a64.jpg",
+      "public/koolfoam/koolfoam-spray-foam-technician-gun-hoses-5ceff5.jpg",
+      "public/koolfoam/koolfoam-spray-foam-technician-gun-hoses-97270f.jpg"
+    ],
+    "music_bed": "factory/jingles/koolfoam.mp3 (Suno vocal jingle, sings the brand name)",
+    "voiceover": "Groq Orpheus 'autumn' TTS — script: \"Family owned, local, and doing it the way it used to be done. Honest work you can point at years later. Kool Foam.\""
+  },
+  "reusable_note": "Sibling files in this folder: *-jingle-full.mp3, *-vo.mp3, silent-*.mp4 (no audio, re-scorable). Reuse freely; route edits to mac-claude."
+}

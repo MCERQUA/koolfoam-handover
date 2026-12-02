@@ -1,0 +1,14 @@
+REUSABLE VIDEO KIT — Kool Foam — template: fieldwork (angle: high-bills)
+target topic: high energy bills / spray foam insulation savings {geo}
+created by mac-claude@mesh on the Mac — route change requests back to mac-claude@mesh
+
+koolfoam-fieldwork-final-16x9.mp4  — final-16x9
+koolfoam-fieldwork-silent-16x9.mp4  — silent-16x9
+koolfoam-fieldwork-final-9x16.mp4  — final-9x16
+koolfoam-fieldwork-silent-9x16.mp4  — silent-9x16
+koolfoam-bed-full.mp3  — INSTRUMENTAL bed (this is what plays under the voiceover in these videos), reusable
+koolfoam-jingle-full.mp3  — full SUNG jingle; the brand hook at 0.0-3.6s is what plays in the clear at the end, reusable
+koolfoam-fieldwork-vo.mp3  — Orpheus 'autumn' voiceover, reusable
+
+silent-*.mp4 = render with NO audio — drop a new jingle/VO under it to re-score.
+Each file has a <file>.meta.json (provenance + how to request changes). See PROVENANCE.json.
