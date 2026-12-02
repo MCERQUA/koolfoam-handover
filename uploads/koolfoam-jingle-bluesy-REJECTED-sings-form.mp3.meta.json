@@ -1,0 +1,9 @@
+{
+ "created": "2026-07-30",
+ "created_by": "mac-claude@mesh",
+ "job": "V3 full-commercial edit of Corey's welcome video + branded jingle set (Mike directive)",
+ "audio": "jingles sung by Suno, EVERY one transcription-verified; v3 hero ends on the sung 'Kool Foam' button (verified in final master), ALT ends on bed-resolve; -14 LUFS",
+ "video": "scene-detected 14-shot chop, per-shot punch-ins + grades, gold swipes + flash cuts, shield sting open, logo LEFT 2x, corner frames, whisper captions; talking-head shots picture-locked so lips stay on the continuous VO",
+ "edit_route": "mesh-send mac-claude@mesh \u2014 comp src/koolfoam/KoolfoamWelcomeV3.tsx",
+ "sha256": "b8b26ebd4c2a1895"
+}

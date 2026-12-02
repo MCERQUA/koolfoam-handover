@@ -1,0 +1,22 @@
+{
+ "asset": "koolfoam-story-coldest-house-16x9.mp4",
+ "client": "koolfoam",
+ "title": "The Coldest House in Enid \u2014 cartoon story commercial",
+ "created": "2026-08-01",
+ "created_by": "mac-claude@mesh",
+ "source_comp": "src/koolfoam/KoolfoamStorySpot.tsx",
+ "edit_route": "mesh-send mac-claude@mesh \u2014 re-renders in minutes; keyframes + clips at ~/koolfoam-social/shots/cartoon/",
+ "pipeline": [
+  "7 Pixar-style keyframes (ChatGPT rig, no baked text/logos)",
+  "Grok i2v animation (muted, 0.62s plate-trim), 736x400 \u2192 cinema treatment",
+  "Remotion assembly: letterbox + grain + vignette + slow dissolves + sparse serif lines",
+  "real keyed shield + NAP end card (580) 574-9013 \u2014 never the old 264-2846",
+  "Atlas VO + koolfoam bed, deep-duck house mix, bed-resolve, -14.4 LUFS"
+ ],
+ "doctrine": "cartoon/3D lane \u2014 stylization makes AI artifacts read as style; no real-job claims",
+ "qc": {
+  "frames_inspected": true,
+  "vo_transcribed_in_final_mix": true,
+  "story_shots": 7
+ }
+}

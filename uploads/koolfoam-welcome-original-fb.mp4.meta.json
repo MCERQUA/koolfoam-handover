@@ -1,0 +1,9 @@
+{
+ "created": "2026-07-30",
+ "created_by": "mac-claude@mesh",
+ "job": "remake of Corey's FB lead-welcome video (fb id 2323077271432650) \u2014 Mike directive",
+ "what_changed": "graded (was underexposed) + whisper-timed captions + shield bug + lower-third + branded end card with VERIFIED NAP (580) 574-9013 / koolfoamllc.com + koolfoam instrumental bed ducked under his dry VO, -14 LUFS. His footage untouched as the base layer.",
+ "note": "caption says 'Corey' without surname \u2014 spelling unverified (transcription heard 'Baes'). If Corey confirms spelling, lower-third updates in one line.",
+ "edit_route": "mesh-send mac-claude@mesh \u2014 comp src/koolfoam/KoolfoamWelcomeV2.tsx",
+ "sha256": "a85d0b8b00325514"
+}
