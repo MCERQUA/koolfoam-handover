@@ -1,0 +1,14 @@
+{
+  "client": "koolfoam",
+  "brand": "Kool Foam",
+  "asset": "koolfoam-welcome-remake-9x16.mp4",
+  "kind": "lead-welcome",
+  "aspect": "9:16",
+  "built_by": "mac-claude@mesh",
+  "date": "2026-08-07",
+  "source": "remotion-studio/src/koolfoam/KoolfoamWelcomeV2.tsx",
+  "composition": "KoolfoamWelcomeV",
+  "fix": "RE-RENDERED 2026-08-07. Cropping Corey's 16:9 footage to 9:16 sliced the end slate BURNED INTO his own video — 'KOOL FOAM' lost its K and M, 'Comfort you can feel' read 'mfort you can t'. Tall formats now FIT instead of FILL once his slate is on screen. The 16x9 and 1x1 cuts were never affected.",
+  "encode": "h264 crf30 veryslow -tune animation, VMAF 90.6 vs master",
+  "to_edit": "mesh-send mac-claude@mesh; composition KoolfoamWelcomeV"
+}

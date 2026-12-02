@@ -1,0 +1,37 @@
+{
+  "schema": "mac-provenance/1",
+  "file": "koolfoam-blitz-vo.mp3",
+  "tenant": "koolfoam",
+  "kind": "audio",
+  "url": "https://koolfoam.jam-bot.com/uploads/video-templates/blitz/koolfoam-blitz-vo.mp3",
+  "created_by": "mac-claude@mesh",
+  "created_on_node": "macdaddy (Mac mini M4)",
+  "created_at": "2026-07-25T15:42:27.527703+00:00",
+  "editable": true,
+  "route_change_requests_to": "mac-claude@mesh",
+  "how_to_request_changes": "mac-claude generated this on the Mac. To change it (new copy/colors, 'use this photo instead', different length/format), mesh-send --to mac-claude@mesh --kind task with the request, THIS file path, and any new reference image path. mac-claude holds the source project and re-renders it. Do NOT recreate it yourself — send it back for edits.",
+  "brand": "Kool Foam",
+  "template": "blitz",
+  "angle": "high-bills",
+  "target_topic": "high energy bills / spray foam insulation savings Oklahoma",
+  "tool": {
+    "engine": "Remotion motion-graphics (video factory)",
+    "project": "~/remotion-studio",
+    "comp": "TplBlitz / TplBlitzV",
+    "regen_command": "python3 factory/build.py --template blitz --clients koolfoam --vertical --deliver",
+    "config_files": [
+      "factory/clients/koolfoam.json",
+      "factory/copy-packs/spray-foam.json (angle: high-bills)"
+    ]
+  },
+  "source_assets": {
+    "logo": "public/koolfoam/koolfoam-shield-key.png",
+    "photos": [
+      "public/koolfoam/koolfoam-spray-foam-technician-gun-hoses-5ceff5.jpg",
+      "public/koolfoam/koolfoam-spray-foam-technician-gun-hoses-97270f.jpg"
+    ],
+    "music_bed": "factory/jingles/koolfoam-hype.mp3 (Suno action=generate aggressive HYPE bed, for the fast Blitz cuts)",
+    "voiceover": "Groq Orpheus 'autumn' TTS — script: \"Huge energy bills? Spray foam seals your home tight and cuts energy loss up to forty percent. Kool Foam. Free estimates — call today.\""
+  },
+  "reusable_note": "Sibling files in this folder: *-jingle-full.mp3, *-vo.mp3, silent-*.mp4 (no audio, re-scorable). Reuse freely; route edits to mac-claude."
+}
